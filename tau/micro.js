@@ -10,18 +10,24 @@ if(host){try{start()}catch(e){host.classList.add("nogl")}}
 function start(){
   const R=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"high-performance"});
   R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputColorSpace=T.SRGBColorSpace;
-  R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+  R.toneMapping=T.AgXToneMapping??T.ACESFilmicToneMapping;R.toneMappingExposure=1.25;
+  R.shadowMap.enabled=true;R.shadowMap.type=T.VSMShadowMap;
   host.append(R.domElement);
   const S=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.01,100);
-  const key=new T.DirectionalLight(0xfff0dc,2.2);key.position.set(-3,5,4);S.add(key);
-  const rim=new T.DirectionalLight(0xd7ff3a,1.4);rim.position.set(4,2,-4);S.add(rim);
-  new RGBELoader().load("3d/studio.hdr",h=>{const pm=new T.PMREMGenerator(R);S.environment=pm.fromEquirectangular(h).texture;h.dispose()});
+  const key=new T.DirectionalLight(0xfff4e6,2.4);key.position.set(-3,6,4);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=12;key.shadow.blurSamples=20;key.shadow.bias=-.0004;S.add(key);
+  const rim=new T.DirectionalLight(0xcfe0ff,1.1);rim.position.set(4,3,-5);S.add(rim);
+  new RGBELoader().load("3d/studio.hdr",h=>{const pm=new T.PMREMGenerator(R);S.environment=pm.fromEquirectangular(h).texture;S.environmentIntensity=1.1;h.dispose()});
   const G=new T.Group();S.add(G);
   let radius=1;
   new GLTFLoader().load("3d/microscope.glb",g=>{
     const m=g.scene;const box=new T.Box3().setFromObject(m),c=box.getCenter(new T.Vector3());
-    m.position.sub(c);G.add(m);
-    radius=box.getBoundingSphere(new T.Sphere()).radius;fit();host.classList.add("ready");
+    m.position.sub(c);m.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;if(o.material){o.material.envMapIntensity=1.2;if(o.material.map)o.material.map.anisotropy=R.capabilities.getMaxAnisotropy()}}});G.add(m);
+    radius=box.getBoundingSphere(new T.Sphere()).radius;
+    const sz=box.getSize(new T.Vector3());
+    // soft contact shadow on an invisible floor, like a product photo
+    const floor=new T.Mesh(new T.PlaneGeometry(radius*8,radius*8),new T.ShadowMaterial({opacity:.45}));floor.rotation.x=-Math.PI/2;floor.position.y=-sz.y/2-.0005;floor.receiveShadow=true;S.add(floor);
+    const sc=key.shadow.camera,e=radius*1.6;sc.left=-e;sc.right=e;sc.top=e;sc.bottom=-e;sc.near=.01;sc.far=radius*20;key.position.set(-radius*3,radius*6,radius*4);sc.updateProjectionMatrix();
+    fit();host.classList.add("ready");
   },undefined,()=>host.classList.add("nogl"));
 
   function fit(){
@@ -45,8 +51,8 @@ function start(){
     sp+=((RM?0:p*Math.PI*1.6)-sp)*.08;
     const t=(performance.now()-t0)/1000;
     G.rotation.y=-.6+sp+(RM?0:Math.sin(t*.4)*.06)+px*.35;
-    G.rotation.x=py*.12;
-    G.position.y=RM?0:Math.sin(t*.9)*radius*.02;
+    G.rotation.x=0;
+    
     R.render(S,cam);
   })();
 }

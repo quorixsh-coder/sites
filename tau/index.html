@@ -15,7 +15,7 @@
   --paper:#f4f1ea;--paper2:#ebe6db;--ink:#0e1620;--muted:#58616c;--navy:#0b1f3a;--navy2:#132c4f;
   --sea:#1546a0;--lime:#d7ff3a;--line:rgba(14,22,32,.12);
   --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;
-  --r-sm:12px;--r-md:20px;--r-lg:32px;
+  --r-sm:6px;--r-md:8px;--r-lg:12px;
   --disp:'Frank',serif;--body:'Rubik',system-ui,sans-serif;
   --ease:cubic-bezier(.2,.8,.2,1);
 }
@@ -30,8 +30,8 @@ button,input,select{font:inherit;color:inherit}
 .skip{position:fixed;top:-60px;right:16px;z-index:100;background:var(--lime);color:var(--navy);padding:10px 16px;border-radius:10px;font-weight:700}
 .skip:focus{top:12px}
 .wrap{width:min(1240px,100% - 40px);margin-inline:auto}
-.eyebrow{font:700 .8rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--sea);display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.eyebrow{font:500 .95rem/1 var(--body);letter-spacing:0;text-transform:uppercase;color:var(--sea);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:none}
 .dark .eyebrow{color:var(--lime)}
 h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02em;text-wrap:balance;margin-top:var(--s4)}
 .lede{font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--muted);max-width:56ch;margin-top:var(--s4)}
@@ -54,7 +54,7 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 .links a{padding:10px 14px;border-radius:999px;color:rgba(255,255,255,.88);font-weight:500;transition:background .2s,color .3s}
 .links a:hover{background:rgba(255,255,255,.14)}
 .nav.solid .links a{color:var(--ink)}.nav.solid .links a:hover{background:rgba(14,22,32,.06)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;font-weight:700;background:var(--lime);color:var(--navy);transition:transform .25s var(--ease),background .2s;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:8px;border:0;cursor:pointer;font-weight:700;background:var(--lime);color:var(--navy);transition:transform .25s var(--ease),background .2s;white-space:nowrap}
 .btn:active{transform:scale(.97);transition-duration:.1s}
 .btn svg{width:18px;height:18px}
 .btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
@@ -68,8 +68,8 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 .hero .bg img{width:100%;height:100%;object-fit:cover;transform-origin:50% 60%}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,31,58,.55) 0%,rgba(11,31,58,.1) 30%,rgba(11,31,58,.35) 55%,rgba(8,20,38,.92) 100%)}
 .hero .content{position:relative;padding:150px 0 var(--s8)}
-.hero .kicker{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22);padding:8px 14px 8px 8px;border-radius:999px;font-size:.9rem}
-.hero .kicker .dot{background:var(--lime);color:var(--navy);font-weight:800;border-radius:999px;padding:4px 10px;font-size:.78rem}
+.hero .kicker{display:inline-flex;align-items:center;gap:10px;background:rgba(8,20,38,.55);padding:8px 14px 8px 8px;border-radius:8px;font-size:.9rem}
+.hero .kicker .dot{background:var(--lime);color:var(--navy);font-weight:800;border-radius:4px;padding:4px 10px;font-size:.78rem}
 .hero h1{font:900 clamp(2.9rem,8.6vw,8rem)/1 var(--disp);letter-spacing:-.03em;margin-top:var(--s5);text-wrap:balance;max-width:12ch}
 .hero h1 .hl{color:var(--lime)}
 .hero p.sub{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:46ch;margin-top:var(--s5);color:rgba(255,255,255,.85)}
@@ -80,12 +80,12 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 
 /* finder */
 .finder{margin-top:var(--s6);max-width:760px}
-.search{display:flex;align-items:center;gap:var(--s3);background:rgba(255,255,255,.94);color:var(--ink);border-radius:999px;padding:8px 8px 8px 8px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.search{display:flex;align-items:center;gap:var(--s3);background:#fff;color:var(--ink);border-radius:12px;padding:8px 8px 8px 8px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
 .search svg.mag{width:22px;height:22px;margin-inline-start:14px;color:var(--muted);flex:none}
 .search input{flex:1;min-width:0;border:0;background:none;font-size:1.1rem;padding:12px 4px;outline:none}
 .search input::placeholder{color:#7b838c}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s4)}
-.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;cursor:pointer;font-weight:500;transition:background .2s,transform .2s var(--ease)}
+.chip{min-height:40px;padding:0 16px;border-radius:6px;border:1px solid rgba(255,255,255,.45);background:rgba(8,20,38,.45);color:#fff;cursor:pointer;font-weight:500;transition:background .2s,transform .2s var(--ease)}
 .chip:hover{background:rgba(255,255,255,.22)}
 .chip:active{transform:scale(.96)}
 .results{margin-top:var(--s3);background:#fff;color:var(--ink);border-radius:var(--r-md);box-shadow:0 30px 80px rgba(0,0,0,.4);overflow:hidden;max-height:0;opacity:0;transition:max-height .45s var(--ease),opacity .25s}
@@ -122,12 +122,12 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 .fac .head{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s6);flex-wrap:wrap}
 .track-wrap{margin-top:var(--s7)}
 .track{display:flex;gap:var(--s5);padding-inline:max(20px,calc((100vw - 1240px)/2))}
-.fcard{position:relative;flex:none;width:clamp(260px,28vw,380px);aspect-ratio:3/4;border-radius:var(--r-lg);overflow:hidden;color:#fff;background:var(--navy);transition:transform .35s var(--ease)}
+.fcard{position:relative;flex:none;width:clamp(260px,28vw,380px);aspect-ratio:3/4;border-radius:4px;overflow:hidden;color:#fff;background:var(--navy);transition:transform .35s var(--ease)}
 .fcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .fcard:hover img{transform:scale(1.06)}
 .fcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(8,20,38,.9))}
 .fcard .tx{position:absolute;inset:auto 0 0 0;padding:var(--s5);z-index:2}
-.fcard .no{position:absolute;top:var(--s5);right:var(--s5);z-index:2;font:700 .8rem/1 var(--body);background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:8px 12px}
+.fcard .no{position:absolute;top:var(--s5);right:var(--s5);z-index:2;font:900 1.4rem/1 var(--disp);color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.4)}
 .fcard h3{font:900 1.9rem/1.05 var(--disp);letter-spacing:-.01em}
 .fcard p{font-size:.92rem;color:rgba(255,255,255,.8);margin-top:8px}
 .fcard .more{display:inline-flex;margin-top:var(--s4);font-weight:700;color:var(--lime);gap:8px;align-items:center}
@@ -135,13 +135,13 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 /* research / 3d */
 .research{background:var(--navy);color:#fff;padding:var(--s9) 0;position:relative;overflow:hidden}
 .research .grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s7);align-items:center}
-#micro3d{position:relative;aspect-ratio:1/1;width:100%;border-radius:var(--r-lg);background:radial-gradient(60% 60% at 50% 55%,rgba(215,255,58,.16),transparent 70%)}
+#micro3d{position:relative;aspect-ratio:1/1;width:100%;border-radius:var(--r-lg);background:radial-gradient(55% 55% at 50% 50%,#e9e4d8 0%,#cfc8b8 60%,#b9b1a0 100%)}
 #micro3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;opacity:0;transition:opacity 1s}
 #micro3d.ready canvas{opacity:1}
 #micro3d .fallback{position:absolute;inset:12%;border-radius:var(--r-lg);overflow:hidden;opacity:0;transition:opacity .5s}
 #micro3d.nogl .fallback{opacity:1}
 #micro3d .fallback img{width:100%;height:100%;object-fit:cover}
-#micro3d .tag{position:absolute;bottom:4%;right:4%;font-size:.75rem;color:rgba(255,255,255,.55)}
+#micro3d .tag{position:absolute;bottom:4%;right:4%;font-size:.75rem;color:rgba(14,22,32,.55)}
 .pillars{margin-top:var(--s6);display:grid;gap:2px}
 .pillar{display:grid;grid-template-columns:56px 1fr;gap:var(--s4);padding:var(--s5) 0;border-top:1px solid rgba(255,255,255,.14)}
 .pillar .k{font:900 1.6rem/1 var(--disp);color:var(--lime)}
@@ -183,11 +183,12 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 .tile .tx{position:absolute;inset:auto 0 0 0;padding:var(--s5);z-index:2}
 .tile h3{font:900 1.6rem/1.05 var(--disp)}
 .tile p{font-size:.88rem;color:rgba(255,255,255,.8);margin-top:4px}
-.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t5{grid-column:span 2}
+.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t3{grid-row:span 2}.t5{grid-column:span 2}
 .tile.solid{background:var(--lime);color:var(--navy);display:flex;flex-direction:column;justify-content:space-between;padding:var(--s5)}
 .tile.solid::after{display:none}
-.tile.solid p{color:var(--navy)}
-.tile.solid .n{font:900 3.4rem/1 var(--disp)}
+.tile.solid p{color:var(--navy);font:500 1.15rem/1.4 var(--body);max-width:24ch}
+.tile.solid p b{display:block;font:900 1.7rem/1.1 var(--disp);margin-bottom:6px}
+.tile.solid .n{font:900 clamp(9rem,16vw,13rem)/.8 var(--disp);letter-spacing:-.05em;margin-top:-.04em}
 
 /* events */
 .events{background:var(--paper2);padding:var(--s9) 0}
@@ -198,7 +199,7 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 .ev .d small{display:block;font:500 .8rem/1.4 var(--body);color:var(--muted);margin-top:6px}
 .ev h3{font-size:1.1rem;font-weight:700;text-wrap:balance}
 .ev p{color:var(--muted);font-size:.92rem;margin-top:2px}
-.ev .type{font-size:.8rem;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.ev .type{font-size:.9rem;font-weight:500;color:var(--sea);white-space:nowrap}
 
 /* open day */
 .openday{position:relative;color:#fff;overflow:hidden;background:var(--navy)}
@@ -207,17 +208,17 @@ h2.big{font:900 clamp(2.3rem,5.6vw,4.6rem)/1.02 var(--disp);letter-spacing:-.02e
 .openday .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,31,58,.82),rgba(11,31,58,.9))}
 .openday .in{position:relative;padding:var(--s9) 0;display:grid;grid-template-columns:1fr 1fr;gap:var(--s7);align-items:center}
 .date{font:900 clamp(4rem,12vw,10rem)/.9 var(--disp);letter-spacing:-.04em;color:var(--lime)}
-.form{background:rgba(19,44,79,.78);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);border:1px solid rgba(255,255,255,.16);box-shadow:0 40px 100px rgba(0,0,0,.35);border-radius:var(--r-lg);padding:var(--s6);display:grid;gap:var(--s4)}
+.form{background:var(--paper);color:var(--ink);border-top:6px solid var(--lime);border-radius:var(--r-lg);padding:var(--s6);display:grid;gap:var(--s4)}
 .form h3{font:900 1.8rem/1.1 var(--disp)}
 .form label{display:grid;gap:6px;font-size:.88rem;font-weight:500}
-.form input,.form select{width:100%;min-height:50px;border-radius:14px;border:1px solid rgba(255,255,255,.3);background:rgba(8,20,38,.35);padding:0 14px;color:#fff}
+.form input,.form select{width:100%;min-height:50px;border-radius:6px;border:1.5px solid rgba(14,22,32,.25);background:#fff;padding:0 14px;color:var(--ink)}
 .form select option{color:var(--ink)}
-.form input:focus{outline:2px solid var(--lime);outline-offset:1px}
-.form .err{color:#ffd0c4;font-size:.82rem;min-height:1em}
-.form .note{font-size:.78rem;color:rgba(255,255,255,.65)}
+.form input:focus{outline:2px solid var(--sea);outline-offset:1px}
+.form .err{color:#b3261e;font-size:.82rem;min-height:1em}
+.form .note{font-size:.8rem;color:var(--muted)}
 .form .ok{display:none;text-align:center;padding:var(--s5) 0}
 .form.done .ok{display:block}.form.done .fields{display:none}
-.ok svg{width:56px;height:56px;margin:0 auto var(--s3);color:var(--lime)}
+.ok svg{width:56px;height:56px;margin:0 auto var(--s3);color:var(--sea)}
 .fields{display:grid;gap:var(--s4)}
 
 /* footer */
@@ -260,6 +261,7 @@ footer .legal{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid rg
   .story.wide{flex-direction:column;align-items:stretch}.story.wide .ph{width:100%}
   .bento{grid-template-columns:1fr;grid-auto-rows:220px}
   .t1,.t2,.t5{grid-column:auto;grid-row:auto}
+  .t3{grid-row:span 2}
   .ev{grid-template-columns:80px 1fr}.ev .type{display:none}
   .ev .d{font-size:1.6rem}
   .results .deg{display:none}
@@ -369,7 +371,6 @@ footer .legal{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid rg
       <div class="pillars">
         <div class="pillar rv"><span class="k tnum">7</span><div><h3>מדליות זהב ב-iGEM</h3><p>בשמונה שנים, נבחרת הסטודנטים בתחרות הביולוגיה הסינתטית הבינלאומית.</p></div></div>
         <div class="pillar rv"><span class="k tnum">3</span><div><h3>חוקרים מצוטטים במיוחד</h3><p>ברשימת החוקרים המצוטטים ביותר בעולם לשנה זו.</p></div></div>
-        <div class="pillar rv"><span class="k">∞</span><div><h3>שאלות פתוחות</h3><p>הרצאות פתוחות לקהל במכון ללימודים מתקדמים, כל שבוע.</p></div></div>
       </div>
     </div>
   </div>
@@ -382,12 +383,12 @@ footer .legal{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid rg
 
 <section class="news" aria-labelledby="newsT">
   <div class="wrap">
-    <div class="head"><div><span class="eyebrow">מה חדש</span><h2 class="big" id="newsT">סיפורים מהקמפוס</h2></div><a class="btn ghost" href="#newsT">לכל החדשות <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a></div>
+    <div class="head"><div><span class="eyebrow">מה חדש</span><h2 class="big" id="newsT">סיפורים מהקמפוס</h2></div><a class="btn ghost" href="https://www.tau.ac.il/" target="_blank" rel="noopener">לכל החדשות באתר הנוכחי <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a></div>
     <div class="grid">
-      <a class="story lead rv" href="#newsT"><div class="ph"><img src="images/grad.webp" alt="" loading="lazy"></div><div class="meta"><b>הישגים</b><span class="tnum">14.12.2026</span></div><h3>שבע מדליות זהב בשמונה שנים: הנבחרת שוב מצטיינת בתחרות iGEM</h3></a>
-      <a class="story rv" href="#newsT"><div class="ph"><img src="images/bones.webp" alt="" loading="lazy"></div><div class="meta"><b>מדעי החיים</b><span class="tnum">03.12.2026</span></div><h3>לדפוק את הראש בקיר? זוהי שיטת התקשורת של החולדים</h3></a>
-      <a class="story rv" href="#newsT"><div class="ph"><img src="images/lib.webp" alt="" loading="lazy"></div><div class="meta"><b>מינויים</b><span class="tnum">08.12.2026</span></div><h3>מנהל אקדמי חדש למרכז קורת לציוויליזציה יהודית</h3></a>
-      <a class="story wide rv" href="#newsT"><div class="ph"><img src="images/study.webp" alt="" loading="lazy"></div><div><div class="meta"><b>מחקר</b><span class="tnum">23.11.2026</span></div><h3 style="margin-top:8px">המצוטטים ביותר: שלושה חוקרים מהאוניברסיטה ברשימה העולמית</h3></div></a>
+      <div class="story lead rv"><div class="ph"><img src="images/grad.webp" alt="" loading="lazy"></div><div class="meta"><b>הישגים</b><span class="tnum">14.12.2026</span></div><h3>שבע מדליות זהב בשמונה שנים: הנבחרת שוב מצטיינת בתחרות iGEM</h3></div>
+      <div class="story rv"><div class="ph"><img src="images/bones.webp" alt="" loading="lazy"></div><div class="meta"><b>מדעי החיים</b><span class="tnum">03.12.2026</span></div><h3>לדפוק את הראש בקיר? זוהי שיטת התקשורת של החולדים</h3></div>
+      <div class="story rv"><div class="ph"><img src="images/lib.webp" alt="" loading="lazy"></div><div class="meta"><b>מינויים</b><span class="tnum">08.12.2026</span></div><h3>מנהל אקדמי חדש למרכז קורת לציוויליזציה יהודית</h3></div>
+      <div class="story wide rv"><div class="ph"><img src="images/study.webp" alt="" loading="lazy"></div><div><div class="meta"><b>מחקר</b><span class="tnum">23.11.2026</span></div><h3 style="margin-top:8px">המצוטטים ביותר: שלושה חוקרים מהאוניברסיטה ברשימה העולמית</h3></div></div>
     </div>
   </div>
 </section>
@@ -398,8 +399,8 @@ footer .legal{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid rg
     <h2 class="big" id="campT">יותר מכיתות.<br>מוזיאונים, גנים וים.</h2>
     <div class="bento">
       <div class="tile t1 rv"><img data-par src="images/museum.webp" alt="תצוגת שלדים במוזיאון טבע" loading="lazy"><div class="tx"><h3>מוזיאון הטבע</h3><p>מוזיאון הטבע ע״ש שטיינהרדט, בתוך הקמפוס.</p></div></div>
-      <div class="tile t2 rv"><img data-par src="images/garden.webp" alt="צמחי מים בגן בוטני" loading="lazy"><div class="tx"><h3>הגן הבוטני</h3><p>פינה ירוקה ושקטה בין השיעורים.</p></div></div>
-      <div class="tile solid rv"><span class="n tnum">4</span><p><b>מוזיאונים וגנים</b><br>כולל אנו, מוזיאון העם היהודי, והגן הזואולוגי.</p></div>
+      <div class="tile rv"><img data-par src="images/garden.webp" alt="צמחי מים בגן בוטני" loading="lazy"><div class="tx"><h3>הגן הבוטני</h3><p>פינה ירוקה ושקטה בין השיעורים.</p></div></div>
+      <div class="tile solid t3 rv"><span class="n tnum">4</span><p><b>מוזיאונים וגנים</b>מוזיאון הטבע, אנו: מוזיאון העם היהודי, הגן הבוטני והגן הזואולוגי.</p></div>
       <div class="tile rv"><img data-par src="images/lib2.webp" alt="אולם ספרייה עם מדפים גבוהים" loading="lazy"><div class="tx"><h3>הספריות</h3></div></div>
       <div class="tile t5 rv"><img data-par src="images/stairs.webp" alt="סטודנטים בכניסה לבניין" loading="lazy"><div class="tx"><h3>הקהילה</h3><p>אגודות, מועדונים וספורט, כל השבוע.</p></div></div>
       <div class="tile t2 rv"><img data-par src="images/skyline.webp" alt="קו הרקיע של תל אביב" loading="lazy"><div class="tx"><h3>תל אביב</h3><p>הקמפוס ברמת אביב, דקות מהים ומהמרכז.</p></div></div>
@@ -436,7 +437,7 @@ footer .legal{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid rg
         <label>טלפון נייד<input name="p" type="tel" inputmode="tel" autocomplete="tel" required></label>
         <label>מה מעניין אתכם?<select name="f"><option>עוד לא החלטתי</option><option>הנדסה</option><option>מדעים מדויקים</option><option>מדעי החיים</option><option>רפואה ומדעי הבריאות</option><option>משפטים</option><option>מדעי החברה</option><option>ניהול</option><option>מדעי הרוח</option><option>אמנויות</option></select></label>
         <div class="err" id="err" role="alert"></div>
-        <button class="btn" type="submit">שמרו לי מקום</button>
+        <button class="btn ink" type="submit">שמרו לי מקום</button>
         <p class="note">זהו דמו: שום פרט לא נשלח או נשמר.</p>
       </div>
       <div class="ok" role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><h3>נתראה ב-4.2!</h3><p class="note" style="margin-top:8px">בגרסה החיה תגיע כאן הודעת אישור ותזכורת יום לפני.</p></div>
@@ -451,7 +452,7 @@ footer .legal{margin-top:var(--s7);padding-top:var(--s5);border-top:1px solid rg
       <div><a class="brand" href="#top" style="color:#fff"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#132c4f"/><path d="M16 46V18h32" stroke="#d7ff3a" stroke-width="7" fill="none"/><circle cx="40" cy="38" r="8" fill="#d7ff3a"/></svg>אוניברסיטת תל אביב</a><p style="margin-top:12px;max-width:34ch">קונספט עיצוב לא רשמי. הסמל והעיצוב בעמוד הזה אינם המיתוג של האוניברסיטה.</p></div>
       <div><h4>לימודים</h4><ul><li><a href="#programs">חיפוש תואר</a></li><li><a href="#faculties">פקולטות</a></li><li><a href="#open">יום פתוח</a></li></ul></div>
       <div><h4>קמפוס</h4><ul><li><a href="#campus">מוזיאונים וגנים</a></li><li><a href="#events">אירועים</a></li><li><a href="#research">מחקר</a></li></ul></div>
-      <div><h4>מידע</h4><ul><li><a href="#top">הצהרת נגישות (טיוטה)</a></li><li><a href="#top">מדיניות פרטיות (טיוטה)</a></li></ul></div>
+      <div><h4>מידע</h4><ul><li><a href="https://www.tau.ac.il/" target="_blank" rel="noopener">האתר הרשמי</a></li><li>הצהרת נגישות ומדיניות פרטיות: יצורפו בגרסה החיה</li></ul></div>
     </div>
     <div class="legal"><span>תמונות: Pexels (רישיון Pexels), להמחשה בלבד ולא מהקמפוס. מודל תלת-ממד: Poly Haven, CC0.</span><span>הכותרות והאירועים מבוססים על פרסומים פומביים מדצמבר 2026.</span></div>
   </div>
