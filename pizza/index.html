@@ -439,6 +439,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 if(location.search.includes("shot"))$$(".reveal").forEach(el=>el.classList.add("in"));else $$(".reveal").forEach(el=>io.observe(el));
 </script>
 <script>window.FX={"model": "pizza", "accent": "#e03a1e", "pop": "#ffb703", "deep": "#7d190d"}</script>
-<script src="vendor/gsap.min.js" defer></script><script src="vendor/ScrollTrigger.min.js" defer></script><script src="vendor/three.min.js" defer></script><script src="fx.js" defer></script>
+<script src="vendor/gsap.min.js" defer></script><script src="vendor/ScrollTrigger.min.js" defer></script><script src="fx.js" defer></script><script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script><script type="module" src="stage3d.js"></script>
 </body>
 </html>
