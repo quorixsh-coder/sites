@@ -34,16 +34,19 @@ function gs(){if(RM||!window.gsap||!window.ScrollTrigger)return;gsap.registerPlu
 addEventListener("load",()=>{gs();if(!RM)three()});
 
 /* ---------------- 3D ---------------- */
-function three(){const host=$("#hero3d");if(!host||!window.THREE)return;const T=THREE;
+function three(){const host=$("#stage3d");if(!host||!window.THREE)return;const T=THREE;
  const R=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:"high-performance"});R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;host.append(R.domElement);
  const S=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,100);cam.position.set(0,0.6,9);
- S.add(new T.HemisphereLight(0xffffff,0x442211,1.2));const key=new T.DirectionalLight(0xffffff,2.6);key.position.set(-4,6,5);S.add(key);
+ {const E=new T.Scene();E.background=new T.Color("#20160f");const box=(c,i,x,y,z,sx,sy)=>{const m=new T.Mesh(new T.PlaneGeometry(sx,sy),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);E.add(m)};
+  box("#ffffff",6,-5,6,5,6,4);box("#ffffff",2.5,6,2,2,3,6);box(CFG.pop||"#ffcc66",3,4,-1,-6,6,3);box(CFG.accent||"#ff5533",2,-6,-2,-3,4,4);box("#ffffff",1.2,0,-6,0,10,10);
+  const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(E,.03).texture;}
+ S.add(new T.HemisphereLight(0xffffff,0x442211,.6));const key=new T.DirectionalLight(0xffffff,2.6);key.position.set(-4,6,5);S.add(key);
  const rim=new T.PointLight(new T.Color(CFG.pop||"#ffcc66"),40,30);rim.position.set(4,2,-3);S.add(rim);const rim2=new T.PointLight(new T.Color(CFG.accent||"#ff5533"),30,30);rim2.position.set(-4,-2,3);S.add(rim2);
  const G=new T.Group();S.add(G);const float=[];
  const M=(c,o={})=>new T.MeshPhysicalMaterial(Object.assign({color:new T.Color(c),roughness:.45,metalness:0,clearcoat:.6,clearcoatRoughness:.3},o));
  const rnd=(a,b)=>a+Math.random()*(b-a);
  const bumpy=(geo,amt)=>{const p=geo.attributes.position,v=new T.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const n=1+(Math.sin(v.x*9)+Math.sin(v.y*11)+Math.sin(v.z*7))*amt;p.setXYZ(i,v.x*n,v.y*n,v.z*n)}geo.computeVertexNormals();return geo};
- const add=(mesh,flo)=>{G.add(mesh);if(flo)float.push({m:mesh,y:mesh.position.y,p:Math.random()*6,s:rnd(.6,1.2)});return mesh};
+ const I=new T.Group();G.add(I);const add=(mesh,flo)=>{if(!flo)I.add(mesh);return mesh};
  const B={
  pizza(){const P=new T.Group();
   P.add(new T.Mesh(new T.CylinderGeometry(1.6,1.62,.16,96),M("#e9b66b",{roughness:.8,clearcoat:0})));
@@ -63,10 +66,9 @@ function three(){const host=$("#hero3d");if(!host||!window.THREE)return;const T=
   const pita=add(new T.Mesh(new T.SphereGeometry(.5,32,16),M("#f0d199",{roughness:.8,clearcoat:0})),1);pita.scale.set(1,.16,1);pita.position.set(-2.4,-1.6,-.4);pita.rotation.set(1.1,0,.3);
   for(let i=0;i<3;i++){const k=add(new T.Mesh(new T.CapsuleGeometry(.09,.4,6,12),M("#6f8f2a",{clearcoat:1})),1);k.position.set(rnd(-2.4,2.4),rnd(-1.5,1.7),rnd(0,1));k.rotation.z=rnd(0,3)}},
  restaurant(){const prof=[[0,0],[.75,0],[.78,.05],[.12,.12],[.07,.3],[.06,1.3],[.4,1.55],[.62,2],[.66,2.6],[.63,2.6],[.59,2.02],[.36,1.6],[0,1.45]].map(a=>new T.Vector2(a[0],a[1]));
-  const glass=new T.Mesh(new T.LatheGeometry(prof,64),new T.MeshPhysicalMaterial({color:"#ffffff",transmission:1,roughness:.04,thickness:.4,ior:1.5,transparent:true,opacity:.95,clearcoat:1}));
-  const wine=new T.Mesh(new T.LatheGeometry([[0,1.5],[.34,1.62],[.55,1.95],[.58,2.15],[0,2.15]].map(a=>new T.Vector2(a[0],a[1])),64),M("#7a0f24",{roughness:.1,clearcoat:1,transmission:.3}));
+  const glass=new T.Mesh(new T.LatheGeometry(prof,64),new T.MeshPhysicalMaterial({color:"#ffffff",roughness:0,metalness:.1,transparent:true,opacity:.28,clearcoat:1,envMapIntensity:3,side:T.DoubleSide,depthWrite:false}));
+  const wine=new T.Mesh(new T.LatheGeometry([[0,1.5],[.34,1.62],[.55,1.95],[.58,2.15],[0,2.15]].map(a=>new T.Vector2(a[0],a[1])),64),M("#8a1028",{roughness:.08,clearcoat:1,envMapIntensity:2}));
   const W=new T.Group();W.add(glass,wine);W.position.set(.6,-1.6,0);W.rotation.z=-.08;add(W);
-  const plate=add(new T.Mesh(new T.LatheGeometry([[0,0],[1.1,0],[1.3,.12],[1.5,.2],[1.48,.24],[1.25,.16],[0,.06]].map(a=>new T.Vector2(a[0],a[1])),64),M("#f7f4ee",{roughness:.25,clearcoat:1})));plate.position.set(-1,-1.2,-.6);plate.rotation.x=.5;
   for(let i=0;i<8;i++){const o=add(new T.Mesh(new T.SphereGeometry(.17,24,16),M(i%3?"#5a6b2a":"#6b1f3a",{roughness:.15,clearcoat:1})),1);o.scale.set(1,1.25,1);o.position.set(rnd(-2.6,2.6),rnd(-1.4,1.9),rnd(-.6,1.2))}},
  bakery(){const donut=(icing,sc)=>{const d=new T.Group();d.add(new T.Mesh(bumpy(new T.TorusGeometry(.5,.26,32,64),.012),M("#d38b45",{roughness:.65,clearcoat:.2})));
    const ic=new T.Mesh(bumpy(new T.TorusGeometry(.5,.27,32,64),.02),M(icing,{roughness:.18,clearcoat:1}));ic.scale.set(1,1,.55);ic.position.z=.1;d.add(ic);
@@ -90,14 +92,15 @@ function three(){const host=$("#hero3d");if(!host||!window.THREE)return;const T=
   gift(CFG.pop||"#ffd166",.8,2,1.3,-.3);gift("#ef476f",.6,-2.1,-1.3,.5);gift(CFG.deep||"#134e3a",.5,-2.2,1.5,-.5);gift("#06d6a0",.45,2.2,-1.4,.6)}
  };
  (B[CFG.model]||B.pizza)();
- const resize=()=>{const w=host.clientWidth,h=host.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();cam.position.z=w<600?12.5:9.5};resize();addEventListener("resize",resize);
- let mx=0,my=0,vis=true,t0=performance.now();addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
- new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(host);
- host.classList.add("on");
- (function loop(now){requestAnimationFrame(loop);if(!vis)return;const t=(now-t0)/1000,sc=scrollY/innerHeight;
-  G.rotation.y+=((mx*.8+t*.25+sc*2.2)-G.rotation.y)*.06;G.rotation.x+=((my*.4)-G.rotation.x)*.06;G.position.y=Math.sin(t*.9)*.12-sc*1.2;
-  G.children.forEach(c=>{if(c.userData.spin)c.rotation.y=t*.8});
-  float.forEach(f=>{f.m.position.y=f.y+Math.sin(t*f.s+f.p)*.22;f.m.rotation.x+=.004*f.s;f.m.rotation.z+=.003*f.s});
-  R.render(S,cam)})(t0);
+ const bx=new T.Box3().setFromObject(I),sp=bx.getBoundingSphere(new T.Sphere());I.position.sub(sp.center);const rad=sp.radius*1.08;
+ let lift=0;const resize=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;const f=w<600?.7:.5,tn=Math.tan(T.MathUtils.degToRad(cam.fov/2));const d=rad/(f*tn*Math.min(1,cam.aspect));cam.position.set(0,0,d);cam.lookAt(0,0,0);cam.updateProjectionMatrix();lift=d*tn*(w<600?.16:.12)};resize();addEventListener("resize",resize);
+ let mx=0,my=0,vis=false,prog=0,t0=performance.now();addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;host.classList.toggle("on",vis)}).observe(host);
+ const st=$(".statement");if(window.ScrollTrigger&&st)ScrollTrigger.create({trigger:st,start:"top bottom",end:"+=220%",onUpdate:s=>prog=s.progress});
+ const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+ (function loop(now){requestAnimationFrame(loop);if(!vis)return;const t=(now-t0)/1000,k=ease(prog*1.6);
+  G.scale.setScalar(.7+.3*k);G.rotation.y+=((Math.sin(prog*Math.PI*2)*.55+Math.sin(t*.4)*.15+mx*.5)-G.rotation.y)*.08;if(CFG.model==="pizza"&&I.children[0])I.children[0].rotation.y=prog*Math.PI*2+t*.2;G.rotation.x+=((.12+my*.25)-G.rotation.x)*.06;G.position.y=lift+Math.sin(t*.9)*.05*rad;
+  I.children.forEach(c=>{if(c.userData.spin)c.rotation.y=t*.8});
+ R.render(S,cam)})(t0);
 }
 })();
