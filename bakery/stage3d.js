@@ -28,7 +28,7 @@ function start(){
    g.computeVertexNormals();
    const m=new T.MeshStandardMaterial({map:t,bumpMap:t,bumpScale:1.2,roughness:.62,metalness:0});
    const pz=new T.Mesh(g,m);I.add(pz);pz.userData.spin=1;I.rotation.x=.62;},
-  async streetfood(){const t=await loadTex("3d/shawarma.webp");t.wrapS=T.RepeatWrapping;t.repeat.set(2,1);
+  async streetfood(){const t=await loadTex("3d/shawarma.webp");t.wrapS=T.RepeatWrapping;t.repeat.set(1,1);
    const prof=[];for(let i=0;i<=40;i++){const y=i/40;prof.push(new T.Vector2(.15+.11*Math.pow(y,.8)-.05*Math.pow(y,6)+.006*Math.sin(y*40),y*1.0))}
    prof.unshift(new T.Vector2(0,0));prof.push(new T.Vector2(0,1));
    const meat=new T.Mesh(new T.LatheGeometry(prof,96),new T.MeshStandardMaterial({map:t,bumpMap:t,bumpScale:1.2,roughness:.45,envMapIntensity:.7}));
