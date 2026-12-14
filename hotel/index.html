@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אלמה · מלון בוטיק על הים</title>
+<meta name="description" content="מלון בוטיק על קו המים: חדרים וסוויטות מול הים, ספא, ארוחת בוקר על המרפסת והזמנה ישירה במחיר הכי טוב.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b171b">
+<link rel="preload" href="images/hero-pool.webp" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b171b'/%3E%3Cpath d='M14 44V26a18 18 0 0 1 36 0v18' fill='none' stroke='%237fe3d2' stroke-width='4'/%3E%3Cpath d='M10 50c5 0 5-3 10.5-3s5.5 3 11 3 5.5-3 11-3 5.5 3 11.5 3' fill='none' stroke='%23f4efe7' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Frank Ruhl Libre";font-weight:400;font-display:swap;src:url(fonts/frank-ruhl-libre-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Frank Ruhl Libre";font-weight:500;font-display:swap;src:url(fonts/frank-ruhl-libre-hebrew-500-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Frank Ruhl Libre";font-weight:400;font-display:swap;src:url(fonts/frank-ruhl-libre-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Frank Ruhl Libre";font-weight:500;font-display:swap;src:url(fonts/frank-ruhl-libre-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Heebo;font-weight:400;font-display:swap;src:url(fonts/heebo-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:500;font-display:swap;src:url(fonts/heebo-hebrew-500-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:700;font-display:swap;src:url(fonts/heebo-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:400;font-display:swap;src:url(fonts/heebo-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Heebo;font-weight:500;font-display:swap;src:url(fonts/heebo-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Heebo;font-weight:700;font-display:swap;src:url(fonts/heebo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+
+:root{
+  --ink:#0b171b;--ink2:#112127;--ink3:#162b32;--line:rgba(244,239,231,.12);
+  --bone:#f4efe7;--mute:rgba(244,239,231,.7);--aq:#7fe3d2;--aq2:#aef1e6;--aqd:#062521;
+  --sand:#efe8dc;--sand2:#e5dccd;--sink:#10201f;--smute:rgba(16,32,31,.7);--sac:#0b6f63;
+  --ease:cubic-bezier(.2,.8,.2,1);--wrap:min(1280px,100% - 48px);--r:26px;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--bone);font:400 17px/1.6 Heebo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2.5px solid var(--aq);outline-offset:3px;border-radius:8px}
+.skip{position:fixed;inset-inline-start:16px;top:-80px;background:var(--aq);color:var(--aqd);padding:12px 18px;border-radius:12px;z-index:200;font-weight:700;text-decoration:none}
+.skip:focus{top:14px}
+.wrap{width:var(--wrap);margin-inline:auto}
+.d{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:500;line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.d em{font-style:normal;color:var(--aq)}
+.h2{font-size:clamp(2.3rem,5.2vw,4.6rem)}
+.kick{font-size:.88rem;font-weight:500;color:var(--aq);margin:0 0 18px;display:inline-flex;align-items:center;gap:10px}
+.kick::before{content:"";width:22px;height:1.5px;background:currentColor}
+.lead{color:var(--mute);font-size:clamp(1.05rem,1.3vw,1.2rem);max-width:52ch;margin:20px 0 0}
+section{position:relative}
+.tiny{font-size:.8rem;color:var(--mute)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--aq);color:var(--aqd);font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s var(--ease),background .25s,box-shadow .3s;white-space:nowrap}
+.btn:hover{background:var(--aq2);box-shadow:0 14px 40px -12px rgba(127,227,210,.55)}
+.btn:active{transform:scale(.97)}
+.btn.ln{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(244,239,231,.45)}
+.btn.ln:hover{box-shadow:inset 0 0 0 1.5px var(--bone);background:rgba(244,239,231,.06)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:60;padding:16px 0;transition:padding .35s var(--ease),background .35s,box-shadow .35s}
+.hdr .wrap{display:flex;align-items:center;gap:24px}
+.hdr.s{padding:9px 0;background:rgba(11,23,27,.64);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:1.6rem;line-height:1}
+.logo svg{width:40px;height:40px;flex:none}
+.logo small{display:block;font:500 .66rem/1 Heebo,sans-serif;letter-spacing:.16em;color:var(--mute);margin-top:6px}
+.nav{display:flex;gap:2px;list-style:none;margin:0 auto 0 0;padding:0}
+.nav a{display:block;padding:10px 14px;border-radius:999px;text-decoration:none;color:var(--mute);font-weight:500;transition:color .2s,background .2s}
+.nav a:hover{color:var(--bone);background:rgba(244,239,231,.07)}
+.hdr .btn{min-height:44px;padding:0 20px}
+.mb{display:none;width:46px;height:46px;border-radius:50%;border:0;background:rgba(244,239,231,.1);cursor:pointer;place-items:center;margin-inline-start:auto}
+@media(max-width:1020px){.nav,.hdr .btn{display:none}.mb{display:grid}
+ .nav.o{display:flex;position:fixed;inset:72px 12px auto;flex-direction:column;background:var(--ink2);border:1px solid var(--line);border-radius:22px;padding:10px;margin:0;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+ .nav.o a{padding:16px;font-size:1.15rem;color:var(--bone)}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate;padding:130px 0 40px}
+.slides{position:absolute;inset:-4% 0 0;z-index:-2}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.1);transition:opacity 1.8s ease,transform 8s linear}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,23,27,.6) 0%,rgba(11,23,27,.08) 28%,rgba(11,23,27,.28) 55%,rgba(11,23,27,.96) 100%)}
+.hero h1{font-size:clamp(2.9rem,9.4vw,9rem)}
+@media(max-width:600px){.hero::after{background:linear-gradient(180deg,rgba(11,23,27,.6) 0%,rgba(11,23,27,.3) 30%,rgba(11,23,27,.86) 60%,rgba(11,23,27,.98) 100%)}.hero{padding-top:110px}}
+.split .ch{display:inline-block;opacity:0;transform:translateY(.5em);filter:blur(12px);animation:ch 1s var(--ease) forwards;animation-delay:calc(var(--i)*26ms + .15s)}
+.split .w{display:inline-block;white-space:nowrap}
+@keyframes ch{to{opacity:1;transform:none;filter:none}}
+.fade{opacity:0;transform:translateY(18px);animation:ch .9s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-top:28px;flex-wrap:wrap}
+.hero .lead{margin:0;color:rgba(244,239,231,.88)}
+.book{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:6px;padding:8px;border-radius:24px;background:rgba(17,33,39,.5);backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);box-shadow:inset 0 0 0 1px rgba(244,239,231,.16),0 30px 80px rgba(0,0,0,.35);max-width:1000px}
+.f2{padding:10px 18px;border-radius:17px;transition:background .2s;position:relative}
+.f2:hover,.f2:focus-within{background:rgba(244,239,231,.08)}
+.f2 label{display:block;font-size:.78rem;color:var(--mute)}
+.f2 input,.f2 select{all:unset;cursor:pointer;font-weight:700;font-size:1.05rem;width:100%;min-height:30px;color-scheme:dark}
+.f2 option{color:#111}
+.book .btn{min-height:62px;border-radius:18px;padding:0 30px}
+.perk{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:.88rem;color:rgba(244,239,231,.86)}
+.perk span{display:inline-flex;align-items:center;gap:8px}
+.perk svg{width:16px;height:16px;color:var(--aq)}
+@media(max-width:760px){.book{grid-template-columns:1fr 1fr}.book .f2:nth-child(3){grid-column:1/-1}.book .btn{grid-column:1/-1}}
+
+/* figures */
+.figs{border-block:1px solid var(--line)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fig{padding:28px 22px;border-inline-start:1px solid var(--line)}
+.fig:first-child{border:0;padding-inline-start:0}
+.fig b{display:block;font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:clamp(2rem,3.6vw,3rem);line-height:1;font-variant-numeric:tabular-nums}
+.fig b i{font-style:normal;color:var(--aq);font-size:.55em;margin-inline-start:4px}
+.fig span{color:var(--mute);font-size:.95rem}
+.figs .tiny{grid-column:1/-1;padding:0 0 14px;margin:0}
+@media(max-width:760px){.figs .wrap{grid-template-columns:1fr 1fr}.fig{padding:22px 16px}.fig:nth-child(3){border:0;padding-inline-start:0}.fig:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* marquee */
+.rows{padding:clamp(80px,10vw,140px) 0 30px;overflow:hidden}
+.rows .head{margin-bottom:44px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.prow{display:flex;gap:16px;width:max-content;transform:skewX(var(--sk,0deg));animation:mq 80s linear infinite;margin-bottom:16px}
+.prow.rev{animation-direction:reverse}
+.prow figure{margin:0;width:clamp(230px,25vw,380px);aspect-ratio:4/3;border-radius:20px;overflow:hidden;flex:none;position:relative}
+.prow figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.prow figure:hover img{transform:scale(1.06)}
+.prow figcaption{position:absolute;inset:auto 0 0;padding:30px 16px 12px;font-size:.9rem;font-weight:500;background:linear-gradient(transparent,rgba(11,23,27,.82))}
+@keyframes mq{to{transform:translateX(50%) skewX(var(--sk,0deg))}}
+
+/* statement */
+.statement{height:100svh;display:grid;place-items:center;overflow:hidden}
+.statement .frame{position:absolute;inset:0;clip-path:inset(12% 16% 12% 16% round 32px)}
+.statement .frame img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.3)}
+.statement .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(11,23,27,.9) 0%,rgba(11,23,27,.6) 42%,rgba(11,23,27,.08))}
+.statement .txt{position:relative;z-index:2;width:var(--wrap)}
+.statement h2{font-size:clamp(2.6rem,7vw,6.4rem);max-width:11ch}
+.plist{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px;max-width:470px}
+.plist li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:18px;background:rgba(11,23,27,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line)}
+.plist svg{width:24px;height:24px;flex:none;color:var(--aq);margin-top:2px}
+.plist b{display:block}.plist span{color:var(--mute);font-size:.95rem}
+@media(max-width:700px){.statement{height:auto;min-height:100svh;padding:100px 0}.statement .frame{clip-path:none}.statement .frame img{transform:none}.statement .frame::after{background:linear-gradient(180deg,rgba(11,23,27,.55),rgba(11,23,27,.92))}}
+
+/* rooms */
+.hscroll{padding:clamp(80px,10vw,130px) 0 60px;overflow:hidden}
+.hs-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.track{display:flex;gap:22px;padding-inline:max(24px,calc((100vw - 1280px)/2))}
+.rc{flex:none;width:clamp(300px,33vw,480px);position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink2)}
+.rc .im{aspect-ratio:4/5;overflow:hidden;position:relative}
+.rc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.rc:hover .im img{transform:scale(1.05)}
+.rc .im::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(11,23,27,.95));pointer-events:none}
+.rc .tg{position:absolute;top:16px;inset-inline-start:16px;z-index:2;font-size:.8rem;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(11,23,27,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.rc .bd{position:absolute;inset:auto 0 0;padding:24px;z-index:2}
+.rc h3{margin:0;font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:clamp(1.6rem,2.3vw,2.1rem);line-height:1.1}
+.rc .sp{display:flex;gap:14px;font-size:.92rem;flex-wrap:wrap;color:rgba(244,239,231,.86);margin-top:8px}
+.rc .sp span{display:inline-flex;gap:6px;align-items:center}
+.rc .sp svg{width:16px;height:16px;color:var(--aq)}
+.rc .pr{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.rc .pr b{font-size:1.3rem;font-variant-numeric:tabular-nums}.rc .pr small{color:var(--mute);font-size:.85rem;font-weight:400}
+.rc .go{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--bone);color:var(--ink);transition:transform .35s var(--ease),background .2s}
+.rc:hover .go{transform:translateX(-4px);background:var(--aq)}
+.stretch{all:unset;cursor:pointer}.stretch::after{content:"";position:absolute;inset:0;z-index:3}
+.rc:has(.stretch:focus-visible){outline:2.5px solid var(--aq);outline-offset:4px}
+.note{font-size:.85rem;color:var(--mute);margin-top:22px}
+.navs{display:none;gap:8px}
+.navs button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center}
+@media(max-width:899px){.track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:none}.track::-webkit-scrollbar{display:none}.rc{scroll-snap-align:center;width:82vw}.navs{display:flex}}
+
+/* 3d */
+.bld{padding:clamp(90px,11vw,150px) 0}
+.bw{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,60px);align-items:center}
+#hotel3d{position:relative;height:min(82svh,800px);border-radius:var(--r);background:#2b3a48 url(images/pool-sunset-s.webp) center/cover;overflow:hidden;cursor:grab;touch-action:pan-y}
+#hotel3d:active{cursor:grabbing}
+#hotel3d canvas{display:block;width:100%!important;height:100%!important}
+#hotel3d.nogl{background:url(images/pool-sunset.webp) center/cover}
+#hotel3d .tip{position:absolute;bottom:16px;inset-inline-end:16px;font-size:.82rem;color:var(--bone);background:rgba(11,23,27,.6);padding:8px 12px;border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);pointer-events:none}
+#hotel3d .clock{position:absolute;top:16px;inset-inline-start:16px;font-size:.82rem;background:rgba(11,23,27,.6);padding:8px 12px;border-radius:999px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-variant-numeric:tabular-nums;pointer-events:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 18px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-weight:500;color:var(--mute);transition:all .2s var(--ease);display:inline-flex;align-items:center;gap:8px}
+.chip:hover{color:var(--bone);border-color:rgba(244,239,231,.4)}
+.chip[aria-pressed="true"]{background:var(--aq);color:var(--aqd);border-color:var(--aq)}
+.unit{border-radius:22px;padding:24px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--line);min-height:190px}
+.unit h3{margin:0;font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:1.9rem}
+.unit .no{font-size:.85rem;color:var(--aq);font-weight:500}
+.unit dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 18px}
+.unit dt{font-size:.8rem;color:var(--mute)}.unit dd{margin:0;font-weight:700;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.unit .btn{min-height:46px}
+@media(max-width:900px){.bw{grid-template-columns:1fr}#hotel3d{height:62svh;order:-1}}
+
+/* experiences (light band) */
+.exp{background:var(--sand);color:var(--sink);padding:clamp(90px,11vw,150px) 0}
+.exp .kick{color:var(--sac)}.exp .d em{color:var(--sac)}.exp .lead{color:var(--smute)}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(150px,15vw,210px);gap:14px;margin-top:50px}
+.tile{position:relative;border-radius:22px;overflow:hidden;color:var(--bone);margin:0;background:#cfc5b4}
+.tile img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(8,16,18,.82))}
+.tile figcaption{position:absolute;inset:auto 0 0;padding:22px;z-index:2}
+.tile h3{margin:0;font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:clamp(1.35rem,2vw,1.9rem);line-height:1.1}
+.tile p{margin:6px 0 0;font-size:.95rem;color:rgba(244,239,231,.86);max-width:38ch}
+.t1{grid-column:span 7;grid-row:span 3}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 1}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+@media(max-width:820px){.bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.t1{grid-column:1/-1;grid-row:span 2}.t2,.t3,.t4,.t5,.t6{grid-column:span 1;grid-row:span 2}.t3{grid-row:span 1;grid-column:1/-1}}
+@media(max-width:480px){.tile p{display:none}.tile figcaption{padding:16px}}
+
+/* gallery */
+.gal{padding:clamp(90px,11vw,150px) 0 clamp(60px,8vw,100px)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(130px,15vw,230px);grid-auto-flow:dense;gap:12px;margin-top:46px}
+.gi.tl{grid-row:span 2}.gi.wd{grid-column:span 2}.gi.bg2{grid-column:span 2;grid-row:span 2}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:8px}}
+.gi{all:unset;display:block;border-radius:18px;overflow:hidden;cursor:zoom-in;position:relative;background:var(--ink2)}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .4s}
+.gi:hover img{transform:scale(1.04)}
+.gi:focus-visible{outline:2.5px solid var(--aq);outline-offset:3px}
+.lbx{width:min(1200px,calc(100% - 24px));background:#000;padding:0}
+.lbx img{width:100%;max-height:calc(100svh - 120px);object-fit:contain;background:#000}
+.lbx .cap{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;color:var(--mute);gap:12px}
+.lbx .ar{display:flex;gap:8px}
+.lbx .ar button,.x{width:46px;height:46px;border-radius:50%;border:0;background:rgba(244,239,231,.12);cursor:pointer;display:grid;place-items:center}
+
+/* reviews */
+.rev{padding:clamp(60px,8vw,110px) 0}
+.rv3{display:grid;grid-template-columns:minmax(0,.8fr) repeat(2,minmax(0,1fr));gap:16px;margin-top:46px}
+.score{border-radius:var(--r);padding:30px;background:var(--aq);color:var(--aqd);display:flex;flex-direction:column;justify-content:space-between;min-height:300px}
+.score b{font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:clamp(4.6rem,9vw,7rem);line-height:.9;font-variant-numeric:tabular-nums}
+.stars{display:flex;gap:3px;margin:12px 0}.stars svg{width:22px;height:22px}
+.score small{opacity:.8}
+.q{border-radius:var(--r);padding:30px;background:var(--ink2);box-shadow:inset 0 0 0 1px var(--line);margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.q p{margin:0;font-family:"Frank Ruhl Libre",serif;font-size:clamp(1.25rem,1.8vw,1.55rem);line-height:1.4}
+.q footer{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem;border:0;padding:0}
+.q .stars{margin:0;color:var(--aq)}.q .stars svg{width:16px;height:16px}
+@media(max-width:900px){.rv3{grid-template-columns:1fr}.score{min-height:0;gap:24px}}
+
+/* location */
+.loc{padding:clamp(100px,12vw,170px) 0;overflow:hidden;isolation:isolate}
+.loc .bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.loc .bg img{width:100%;height:120%;object-fit:cover;margin-top:-6%}
+.loc .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(11,23,27,.94) 0%,rgba(11,23,27,.75) 46%,rgba(11,23,27,.15))}
+.dist{list-style:none;padding:0;margin:34px 0 30px;max-width:520px}
+.dist li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.dist b{font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:1.6rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dist b small{font:400 .9rem Heebo,sans-serif;color:var(--mute);margin-inline-start:6px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* booking */
+.bk{padding:clamp(90px,11vw,150px) 0;overflow:hidden;isolation:isolate}
+.bk .bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.bk .bg img{width:100%;height:100%;object-fit:cover}
+.bk .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(11,23,27,.55),rgba(11,23,27,.92) 60%)}
+.bkw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,60px);align-items:center}
+.card{border-radius:var(--r);padding:clamp(22px,3vw,38px);background:rgba(11,23,27,.78);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:inset 0 0 0 1px var(--line),0 40px 120px rgba(0,0,0,.4)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.fld label{font-weight:500;font-size:.9rem}
+.fld input,.fld select{min-height:54px;border-radius:14px;border:1px solid rgba(244,239,231,.18);background:rgba(244,239,231,.05);padding:0 16px;transition:border-color .2s,box-shadow .2s;font-size:16px;color-scheme:dark;width:100%}
+.fld select option{color:#111}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--aq);box-shadow:0 0 0 4px rgba(127,227,210,.18)}
+.err{color:#ffb4a2;font-size:.85rem;min-height:1.1em}
+.fld input[aria-invalid="true"]{border-color:#ff8f78}
+.sum{border-radius:18px;background:rgba(244,239,231,.05);padding:18px;margin:6px 0 16px;display:grid;gap:8px;font-variant-numeric:tabular-nums}
+.sum .ln{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:.95rem}
+.sum .ln s{opacity:.8}
+.sum .tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:10px;border-top:1px solid var(--line)}
+.sum .tot b{font-family:"Frank Ruhl Libre",serif;font-weight:500;font-size:2.2rem;line-height:1}
+.save{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--aq);font-size:.95rem}
+.save svg{width:18px;height:18px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--mute);margin:4px 0 6px}
+.chk input{width:22px;height:22px;accent-color:var(--aq);flex:none;margin-top:2px}
+.card .btn{width:100%;margin-top:8px}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;width:100%}
+.ok{display:none;text-align:center;padding:30px 0}
+.ok.show{display:block;animation:ch .6s var(--ease) both}
+.ok svg{width:64px;height:64px;color:var(--aq);margin:0 auto 12px}
+.why{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:4px;max-width:480px}
+.why li{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.why li svg{width:22px;height:22px;color:var(--aq)}
+.why li b{font-variant-numeric:tabular-nums}
+@media(max-width:900px){.bkw{grid-template-columns:1fr}}
+@media(max-width:480px){.r2{grid-template-columns:1fr}}
+
+/* faq */
+.faq{padding:clamp(70px,9vw,120px) 0}
+.fq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-weight:500;font-size:1.12rem;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary svg{width:22px;height:22px;flex:none;color:var(--aq);transition:transform .3s var(--ease)}
+details[open] summary svg{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--mute);max-width:60ch}
+@media(max-width:820px){.fq{grid-template-columns:1fr}}
+
+/* dialogs */
+dialog{border:0;padding:0;border-radius:28px;width:min(1000px,calc(100% - 24px));max-height:calc(100svh - 24px);background:var(--ink2);color:var(--bone);box-shadow:0 50px 140px rgba(0,0,0,.6),inset 0 0 0 1px var(--line)}
+dialog::backdrop{background:rgba(4,10,12,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+dialog[open]{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.dg{display:grid;grid-template-columns:1.1fr 1fr}
+.dg .ph{display:grid;grid-template-rows:1fr 140px;gap:6px;min-height:520px}
+.dg .ph img{width:100%;height:100%;object-fit:cover}
+.dg .ph div{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-height:0}
+.dg .c{padding:34px}
+.dg h2{font-size:2.4rem}
+.dg ul{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dg li{background:rgba(244,239,231,.05);border-radius:14px;padding:12px 14px;font-size:.95rem;display:flex;gap:8px;align-items:center}
+.dg li svg{width:16px;height:16px;color:var(--aq);flex:none}
+.dg .pr{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:8px}
+.dg .pr b{font-size:1.6rem;font-variant-numeric:tabular-nums}
+.x{position:absolute;top:14px;inset-inline-end:14px;z-index:2;background:rgba(11,23,27,.7);backdrop-filter:blur(10px)}
+.txtd .c{padding:34px;max-width:70ch}.txtd h2{font-size:2rem;margin-bottom:14px}.txtd p,.txtd li{color:var(--mute)}
+@media(max-width:760px){.dg{grid-template-columns:1fr}.dg .ph{min-height:0;grid-template-rows:240px 100px}.dg .c{padding:24px}}
+
+/* footer */
+footer.ft{border-top:1px solid var(--line);padding:56px 0 30px;color:var(--mute);font-size:.95rem}
+.ftop{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid var(--line)}
+footer .logo{color:var(--bone)}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}footer a{text-decoration:none}footer nav a:hover{color:var(--bone)}
+.fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:.85rem}
+.lb{background:none;border:0;padding:0;cursor:pointer;color:inherit;min-height:32px}.lb:hover{color:var(--bone);text-decoration:underline}
+
+/* sticky mobile bar + toast */
+.mbar{position:fixed;inset:auto 10px 10px;z-index:55;display:none;gap:8px;padding:8px;border-radius:22px;background:rgba(11,23,27,.72);backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%);box-shadow:inset 0 0 0 1px var(--line),0 20px 50px rgba(0,0,0,.4);transform:translateY(130%);transition:transform .45s var(--ease)}
+.mbar.on{transform:none}
+.mbar .btn{flex:1;min-height:50px}
+.mbar .btn.ln{flex:none;width:50px;padding:0}
+@media(max-width:760px){.mbar{display:flex}body{padding-bottom:84px}}
+.toast{position:fixed;left:50%;bottom:96px;z-index:120;transform:translate(-50%,20px);opacity:0;background:var(--bone);color:var(--ink);padding:14px 20px;border-radius:16px;font-weight:500;box-shadow:0 20px 50px rgba(0,0,0,.35);transition:all .35s var(--ease);pointer-events:none;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.demo{position:fixed;bottom:14px;inset-inline-start:14px;z-index:50;font-size:.75rem;background:rgba(11,23,27,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:6px 12px;border-radius:999px;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}
+@media(max-width:760px){.demo{bottom:auto;top:80px;inset-inline-start:auto;inset-inline-end:12px;opacity:.85}}
+
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.12s!important}
+  .split .ch,.fade{opacity:1;transform:none;filter:none}
+  .rv{opacity:1;transform:none}
+  .prow{animation:none}
+  .statement .frame{clip-path:none}.statement .frame img{transform:none}
+  .slides img{transition:none}
+}
+@media (prefers-reduced-transparency:reduce){.hdr.s,.book,.card,.mbar,.plist li{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--ink2)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן הראשי</a>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="מלון אלמה, לראש העמוד">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 44V26a18 18 0 0 1 36 0v18" fill="none" stroke="#7fe3d2" stroke-width="3"/><path d="M8 52c5 0 5-3 10.5-3s5.5 3 11 3 5.5-3 11-3 5.5 3 11.5 3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>אלמה<small>BOUTIQUE HOTEL</small></span>
+    </a>
+    <nav aria-label="ניווט ראשי"><ul class="nav" id="nav">
+      <li><a href="#rooms">חדרים</a></li>
+      <li><a href="#building">בחירת חדר</a></li>
+      <li><a href="#exp">חוויות</a></li>
+      <li><a href="#gallery">גלריה</a></li>
+      <li><a href="#loc">מיקום</a></li>
+      <li><a href="#faq">שאלות</a></li>
+    </ul></nav>
+    <a class="btn" href="#book">הזמנה ישירה</a>
+    <button class="mb" id="mb" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h10"/></svg></button>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-size" viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-ppl" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5M16 5.2a3 3 0 0 1 0 5.6M18 14.8c1.7.7 2.8 2.5 3 5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M12 4v5M8.5 6.5 12 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 19.5 5.3 16A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z" fill="currentColor"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 8.2c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.4 2.4.3.2.4.1.6 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.2.4.4 0 .5-.2 1.2-.8 1.5-.6.4-1.4.5-2.7 0a9.3 9.3 0 0 1-4.6-4.1c-.7-1.3-.5-2.4-.1-3.2z" fill="currentColor"/></symbol>
+</svg>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1">
+    <div class="slides" aria-hidden="true">
+      <img class="on" src="images/hero-pool.webp" alt="" fetchpriority="high">
+      <img src="images/terrace-white.webp" alt="">
+      <img src="images/sunset-dinner.webp" alt="">
+    </div>
+    <div class="wrap">
+      <p class="kick fade" style="animation-delay:.05s">מלון בוטיק על קו המים · 24 חדרים</p>
+      <h1 class="d" id="h1" data-split>הים מתחיל<br><em>במרפסת שלכם.</em></h1>
+      <div class="hero-row">
+        <p class="lead fade" style="animation-delay:.9s">חדרים מוארים מול המים, ארוחת בוקר על המרפסת ושקיעה מהבריכה. מי שמזמין כאן, ישירות מהמלון, מקבל את המחיר הכי טוב.</p>
+        <div class="cta fade" style="animation-delay:1.05s"><a class="btn ln" href="#rooms">לחדרים ולסוויטות</a></div>
+      </div>
+      <form class="book fade" style="animation-delay:1.2s" id="quick" aria-label="בדיקת זמינות">
+        <div class="f2"><label for="qIn">הגעה</label><input type="date" id="qIn" required></div>
+        <div class="f2"><label for="qOut">עזיבה</label><input type="date" id="qOut" required></div>
+        <div class="f2"><label for="qG">אורחים</label><select id="qG"><option value="1">אורח אחד</option><option value="2" selected>2 אורחים</option><option value="3">3 אורחים</option><option value="4">4 אורחים</option><option value="5">5 אורחים</option></select></div>
+        <button class="btn" type="submit">בדיקת זמינות<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+      </form>
+      <div class="perk fade" style="animation-delay:1.35s">
+        <span><svg aria-hidden="true"><use href="#i-ok"/></svg>הזמנה ישירה, בלי עמלות של אתרי הזמנות</span>
+        <span><svg aria-hidden="true"><use href="#i-ok"/></svg>ביטול חינם עד 7 ימים לפני ההגעה</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="figs" aria-label="המלון במספרים">
+    <div class="wrap">
+      <div class="fig"><b data-count="4.8" data-dec="1">4.8<i>/5</i></b><span>דירוג האורחים בגוגל</span></div>
+      <div class="fig"><b data-count="24">24</b><span>חדרים וסוויטות</span></div>
+      <div class="fig"><b data-count="90">90<i>מ׳</i></b><span>מהבריכה עד החול</span></div>
+      <div class="fig"><b data-count="10">10<i>%</i></b><span>הנחה בהזמנה ישירה</span></div>
+      <p class="tiny">הנתונים בתבנית לדוגמה ויוחלפו בנתוני המלון.</p>
+    </div>
+  </section>
+
+  <section class="rows" aria-labelledby="rT">
+    <div class="wrap head rv">
+      <div>
+        <p class="kick">יום אחד באלמה</p>
+        <h2 class="d h2" id="rT">מהקפה של הבוקר <em>ועד הכוכבים.</em></h2>
+      </div>
+      <a class="btn ln" href="#gallery">לכל התמונות</a>
+    </div>
+    <div class="prow" aria-hidden="true" id="r1"></div>
+    <div class="prow rev" aria-hidden="true" id="r2"></div>
+  </section>
+
+  <section class="statement" aria-labelledby="stT">
+    <div class="frame"><img src="images/sunset-sea.webp" alt="שקיעה ורודה מעל הים, נשקפת ממרפסת המלון" loading="lazy"></div>
+    <div class="txt">
+      <p class="kick">למה להזמין כאן</p>
+      <h2 class="d" id="stT">מזמינים ישירות. <em>מקבלים יותר.</em></h2>
+      <ul class="plist">
+        <li><svg aria-hidden="true"><use href="#i-tag"/></svg><div><b>המחיר הכי נמוך, מובטח</b><span>מצאתם זול יותר באתר אחר? נשווה את המחיר ונוסיף ארוחת בוקר.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>צ׳ק-אאוט מאוחר עד 14:00</b><span>לכל מי שמזמין באתר, לפי זמינות ביום העזיבה.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-chat"/></svg><div><b>מדברים ישר עם המלון</b><span>בקשה מיוחדת, יום הולדת או הצעת נישואין? אנחנו כאן בוואטסאפ.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="hscroll" id="rooms" aria-labelledby="roT">
+    <div class="wrap hs-head">
+      <div class="rv">
+        <p class="kick">חדרים וסוויטות</p>
+        <h2 class="d h2" id="roT">חמישה סוגי חדרים. <em>רובם רואים ים.</em></h2>
+      </div>
+      <div class="navs"><button id="pv" aria-label="החדר הקודם"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><button id="nx" aria-label="החדר הבא"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button></div>
+    </div>
+    <div class="track" id="track"></div>
+    <div class="wrap"><p class="note">המחירים לדוגמה, ללילה בזוגיות כולל ארוחת בוקר, בהזמנה ישירה.</p></div>
+  </section>
+
+  <section class="bld" id="building" aria-labelledby="bT">
+    <div class="wrap bw">
+      <div class="rv">
+        <p class="kick">המלון בתלת-ממד</p>
+        <h2 class="d h2" id="bT">בחרו חדר. <em>ראו מאיפה הנוף.</em></h2>
+        <p class="lead">סובבו את המלון, לחצו על חלון או בחרו סוג חדר. גללו כדי לראות את המלון עובר מהשקיעה אל הלילה.</p>
+        <div class="chips" id="chips" role="group" aria-label="בחירת סוג חדר"></div>
+        <div class="unit" id="unit" aria-live="polite"></div>
+      </div>
+      <div id="hotel3d" class="rv" role="img" aria-label="מודל תלת-ממדי של המלון, הבריכה והחוף. אפשר לבחור סוג חדר גם מהכפתורים."><span class="clock" id="clock">18:20 · שקיעה</span><span class="tip">גררו לסיבוב · לחצו על חלון</span></div>
+    </div>
+  </section>
+
+  <section class="exp" id="exp" aria-labelledby="eT">
+    <div class="wrap">
+      <div class="rv">
+        <p class="kick">חוויות</p>
+        <h2 class="d h2" id="eT">הכל במרחק <em>כמה מדרגות.</em></h2>
+        <p class="lead">ארוחת בוקר, ספא, בריכה ובר שקיעה. לא צריך רכב, לא צריך לתכנן. רק לרדת.</p>
+      </div>
+      <div class="bento">
+        <figure class="tile t1 rv"><img src="images/breakfast.webp" alt="ארוחת בוקר מוגשת על מרפסת לבנה מול הים" loading="lazy" data-par><figcaption><h3>ארוחת בוקר על המרפסת</h3><p>לחם מהמאפייה השכונתית, גבינות מהגליל וקפה טוב. כל בוקר עד 11:00.</p></figcaption></figure>
+        <figure class="tile t2 rv"><img src="images/spa-cave.webp" alt="חדר טיפולים בספא בקירות אבן מעוגלים ובתאורה חמה" loading="lazy" data-par><figcaption><h3>ספא בקומת הקרקע</h3><p>טיפולי זוגות, סאונה רטובה ושעה של שקט.</p></figcaption></figure>
+        <figure class="tile t3 rv"><img src="images/pool-aerial.webp" alt="בריכה ומיטות שיזוף במבט מלמעלה" loading="lazy" data-par><figcaption><h3>בריכה מחוממת</h3></figcaption></figure>
+        <figure class="tile t4 rv"><img src="images/bar-wine.webp" alt="כוס יין אדום מול שקיעה בים" loading="lazy" data-par><figcaption><h3>בר השקיעה</h3><p>יין מקומי וקוקטיילים, כל ערב מ-17:00.</p></figcaption></figure>
+        <figure class="tile t5 rv"><img src="images/dinner-candles.webp" alt="שולחן ערוך עם נרות דולקים לארוחה רומנטית" loading="lazy" data-par><figcaption><h3>ארוחת זוגות</h3><p>שולחן פרטי על הדק, בהזמנה מראש.</p></figcaption></figure>
+        <figure class="tile t6 rv"><img src="images/beach-aerial.webp" alt="מפרץ עם מים צלולים וחוף רחצה במבט מהאוויר" loading="lazy" data-par><figcaption><h3>החוף</h3><p>מגבות, כיסאות ושמשיות מחכים לכם למטה.</p></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="gal" id="gallery" aria-labelledby="gT">
+    <div class="wrap">
+      <div class="rv">
+        <p class="kick">גלריה</p>
+        <h2 class="d h2" id="gT">כדאי לראות <em>לפני שמגיעים.</em></h2>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="rev" aria-labelledby="rvT">
+    <div class="wrap">
+      <div class="rv">
+        <p class="kick">מה אורחים כותבים</p>
+        <h2 class="d h2" id="rvT">באים לסופ״ש. <em>חוזרים לשבוע.</em></h2>
+      </div>
+      <div class="rv3 rv">
+        <div class="score"><div><b>4.8</b><div class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p style="margin:0;font-weight:700">ממוצע ביקורות בגוגל</p></div><small>בתבנית מוצגים ציון וטקסטים לדוגמה. באתר של המלון יופיעו הביקורות האמיתיות מגוגל.</small></div>
+        <blockquote class="q"><p>״פתחנו את התריס בבוקר והים היה ממש שם. ארוחת הבוקר על המרפסת שווה את כל הנסיעה.״</p><footer><span>טקסט לדוגמה · Google</span><span class="stars" aria-label="5 כוכבים"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></footer></blockquote>
+        <blockquote class="q"><p>״הזמנו ישירות דרך האתר, קיבלנו צ׳ק-אאוט מאוחר ובקבוק יין בחדר. צוות שבאמת אכפת לו.״</p><footer><span>טקסט לדוגמה · Google</span><span class="stars" aria-label="5 כוכבים"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="loc" id="loc" aria-labelledby="lT">
+    <div class="bg"><img src="images/coast-aerial.webp" alt="" loading="lazy" data-par></div>
+    <div class="wrap">
+      <div class="rv">
+        <p class="kick">מיקום</p>
+        <h2 class="d h2" id="lT">קרוב לכל מה שחשוב. <em>הכי קרוב לים.</em></h2>
+        <ul class="dist">
+          <li><span>החוף והטיילת</span><b>2<small>דק׳ הליכה</small></b></li>
+          <li><span>מסעדות ובתי קפה במרכז העיר</span><b>6<small>דק׳ הליכה</small></b></li>
+          <li><span>תחנת הרכבת</span><b>8<small>דק׳ נסיעה</small></b></li>
+          <li><span>ראש הנקרה</span><b>15<small>דק׳ נסיעה</small></b></li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%D7%97%D7%95%D7%A3+%D7%A0%D7%94%D7%A8%D7%99%D7%94" target="_blank" rel="noopener">פתיחה בגוגל מפות<svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+          <a class="btn ln" href="https://waze.com/ul?q=%D7%A0%D7%94%D7%A8%D7%99%D7%94" target="_blank" rel="noopener">ניווט בוויז</a>
+        </div>
+        <p class="tiny" style="margin-top:16px">המרחקים לדוגמה, לפי מלון על קו החוף בנהריה.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk" id="book" aria-labelledby="bkT">
+    <div class="bg"><img src="images/wine-terrace.webp" alt="" loading="lazy"></div>
+    <div class="wrap bkw">
+      <div class="rv">
+        <p class="kick">הזמנה ישירה</p>
+        <h2 class="d h2" id="bkT">בלי מתווכים. <em>בלי עמלות.</em></h2>
+        <p class="lead">אתרי הזמנות לוקחים מהמלון עמלה על כל לילה. כשמזמינים כאן, את ההפרש אנחנו מחזירים לכם.</p>
+        <ul class="why">
+          <li><svg aria-hidden="true"><use href="#i-tag"/></svg><span>הנחה על המחיר באתרי ההזמנות</span><b>10%</b></li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span>צ׳ק-אאוט מאוחר, לפי זמינות</span><b>14:00</b></li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg><span>ביטול חינם עד</span><b>7 ימים</b></li>
+        </ul>
+      </div>
+      <div class="card rv" id="bcard">
+        <form id="form" novalidate>
+          <div class="r2">
+            <div class="fld"><label for="fIn">הגעה</label><input id="fIn" type="date" required></div>
+            <div class="fld"><label for="fOut">עזיבה</label><input id="fOut" type="date" required></div>
+          </div>
+          <div class="r2">
+            <div class="fld"><label for="fRoom">חדר</label><select id="fRoom"></select></div>
+            <div class="fld"><label for="fG">אורחים</label><select id="fG"><option value="1">אורח אחד</option><option value="2" selected>2 אורחים</option><option value="3">3 אורחים</option><option value="4">4 אורחים</option><option value="5">5 אורחים</option></select></div>
+          </div>
+          <p class="err" id="eD" role="alert"></p>
+          <div class="sum" aria-live="polite">
+            <div class="ln"><span id="sN">2 לילות</span><span id="sR"></span></div>
+            <div class="ln"><span>באתרי הזמנות</span><s id="sOta"></s></div>
+            <div class="tot"><span>כאן, בהזמנה ישירה</span><b id="sTot">₪0</b></div>
+            <span class="save"><svg aria-hidden="true"><use href="#i-ok"/></svg><span id="sSave"></span></span>
+          </div>
+          <div class="r2">
+            <div class="fld"><label for="fN">שם מלא</label><input id="fN" autocomplete="name" required><span class="err" id="eN"></span></div>
+            <div class="fld"><label for="fP">טלפון</label><input id="fP" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right" required><span class="err" id="eP"></span></div>
+          </div>
+          <label class="chk"><input type="checkbox" id="fO"> <span>אני מאשר/ת שהמלון יחזור אליי לגבי ההזמנה הזו בלבד. <button type="button" class="lb" style="text-decoration:underline" data-open="dPriv">מדיניות פרטיות</button></span></label>
+          <p class="err" id="eO"></p>
+          <button class="btn" type="submit">שריון החדר<svg aria-hidden="true"><use href="#i-arr"/></svg></button>
+          <button class="btn ln wa" type="button" data-wa><svg aria-hidden="true"><use href="#i-wa"/></svg>שאלה מהירה בוואטסאפ</button>
+          <p class="tiny" style="margin:12px 0 0">בתבנית ההזמנה לא נשלחת ולא מחויב כרטיס. באתר של המלון הטופס יתחבר למערכת ההזמנות שלו.</p>
+        </form>
+        <div class="ok" id="ok" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ok"/></svg>
+          <h3 class="d" style="font-size:2rem">החדר שמור לכם.</h3>
+          <p class="lead" style="margin-inline:auto">נחזור אליכם בטלפון תוך שעה כדי לאשר את ההזמנה. בתבנית לא נשלחה הודעה.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="fqT">
+    <div class="wrap fq">
+      <div class="rv">
+        <p class="kick">שאלות נפוצות</p>
+        <h2 class="d h2" id="fqT">לפני <em>שמגיעים.</em></h2>
+        <p class="lead">לא מצאתם תשובה? כתבו לנו בוואטסאפ ונענה תוך דקות.</p>
+      </div>
+      <div class="rv" id="fqs"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ftop">
+      <a class="logo" href="#top" aria-label="מלון אלמה, לראש העמוד"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 44V26a18 18 0 0 1 36 0v18" fill="none" stroke="#7fe3d2" stroke-width="3"/><path d="M8 52c5 0 5-3 10.5-3s5.5 3 11 3 5.5-3 11-3 5.5 3 11.5 3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>אלמה<small>BOUTIQUE HOTEL</small></span></a>
+      <nav aria-label="ניווט תחתון"><a href="#rooms">חדרים</a><a href="#exp">חוויות</a><a href="#gallery">גלריה</a><a href="#loc">מיקום</a><a href="#book">הזמנה ישירה</a></nav>
+    </div>
+    <div class="fbot"><span>© 2026 תבנית אתר למלון בוטיק, הצעה עצמאית להמחשה בלבד. השם, הנתונים והמחירים לדוגמה. תמונות: Pexels.</span><span><button class="lb" data-open="dAcc">הצהרת נגישות</button> · <button class="lb" data-open="dPriv">מדיניות פרטיות</button></span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn" href="#book">הזמנה ישירה · 10% הנחה</a><button class="btn ln" type="button" data-wa aria-label="וואטסאפ"><svg aria-hidden="true"><use href="#i-wa"/></svg></button></div>
+<div class="toast" id="toast" role="status"></div>
+<span class="demo">תבנית לדוגמה</span>
+
+<dialog id="dRoom" aria-labelledby="dRT"><button class="x" data-close aria-label="סגירה"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button><div class="dg" id="dRB"></div></dialog>
+<dialog id="dLb" class="lbx" aria-label="תמונה מוגדלת"><button class="x" data-close aria-label="סגירה"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button><img id="lbI" alt=""><div class="cap"><span id="lbC"></span><div class="ar"><button id="lbP" aria-label="התמונה הקודמת"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><button id="lbN" aria-label="התמונה הבאה"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button></div></div></dialog>
+<dialog id="dAcc" class="txtd" aria-labelledby="aT"><button class="x" data-close aria-label="סגירה"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button><div class="c"><h2 class="d" id="aT">הצהרת נגישות (טיוטה)</h2><p>האתר נבנה לפי הנחיות WCAG 2.2 ברמה AA ותקן ישראלי 5568: ניווט מלא במקלדת, טקסט חלופי לתמונות, ניגודיות צבעים תקינה, כיבוד הגדרת "הפחתת תנועה" ותמיכה בקוראי מסך.</p><p>הנגשת המלון עצמו (חניית נכים, חדר נגיש, מעלית) תפורט כאן לפי המצב בפועל.</p><p>רכז/ת הנגישות: שם, טלפון ומייל של המלון יופיעו כאן. זו טיוטה שתושלם לפני העלייה לאוויר.</p></div></dialog>
+<dialog id="dPriv" class="txtd" aria-labelledby="pT"><button class="x" data-close aria-label="סגירה"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button><div class="c"><h2 class="d" id="pT">מדיניות פרטיות (טיוטה)</h2><p>הפרטים שמשאירים בטופס (שם, טלפון ותאריכים) משמשים רק לטיפול בהזמנה, נשמרים אצל המלון ולא מועברים לצד שלישי, למעט מערכת ההזמנות.</p><p>אפשר לבקש לעיין בפרטים או למחוק אותם בכל עת. בתבנית הזו לא נשמר ולא נשלח שום מידע.</p><p>זו טיוטה שתותאם לחוק הגנת הפרטיות ולתיקון 13 לפני העלייה לאוויר.</p></div></dialog>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
+<script type="module" src="hotel3d.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ils=n=>"₪"+Math.round(n).toLocaleString("he-IL");
+
+const ROOMS=[
+ {id:"sea",n:"חדר זוגי מול הים",tag:"הכי מוזמן",img:"room-sea",more:["balcony-view","bath-marble"],m:28,g:2,v:"מרפסת מול הים",p:690,am:["מיטה זוגית רחבה","מרפסת פרטית","מקלחת גשם","מכונת אספרסו","מצעים מכותנה מצרית","Wi-Fi מהיר"],d:"חדר מואר עם חלון מהרצפה לתקרה ומרפסת קטנה שנפתחת אל הים."},
+ {id:"suite",n:"סוויטת מרפסת",tag:"נוף פנורמי",img:"suite-balcony",more:["room-curtains","terrace-white"],m:42,g:3,v:"מרפסת פנורמית",p:980,am:["סלון נפרד","מרפסת 12 מ״ר","ספה נפתחת","שני מקלחונים","בר קפה ותה","שירות חדרים"],d:"סוויטה לבנה עם דלתות זכוכית שנפתחות אל מרפסת רחבה וכיסאות לשקיעה."},
+ {id:"spa",n:"סוויטת ספא",tag:"לזוגות",img:"suite-teal",more:["bath-warm","spa-towel"],m:48,g:2,v:"נוף לים מהאמבטיה",p:1240,am:["אמבטיה עומדת","חלוקים ונעלי בית","טיפול זוגי אחד כלול","מערכת סאונד","בקבוק יין בהגעה","צ׳ק-אאוט מאוחר"],d:"הסוויטה לחופשה רומנטית: אמבטיה עומדת מול החלון ושעה בספא כלולה במחיר."},
+ {id:"family",n:"חדר משפחה",tag:"עד 4 אורחים",img:"room-family",more:["pool-sunset","breakfast"],m:36,g:4,v:"נוף לבריכה",p:1090,am:["מיטה זוגית ושתי מיטות","פינת ישיבה","מקרר גדול","עריסה לפי בקשה","קרוב לבריכה","חניה כלולה"],d:"מקום לכולם, צעד מהבריכה. מיטה זוגית, שתי מיטות יחיד ופינת ישיבה."},
+ {id:"ph",n:"פנטהאוז גג",tag:"יחיד במלון",img:"suite-living",more:["balcony-view","hero-pool"],m:70,g:4,v:"מרפסת גג 360°",p:1890,am:["מרפסת גג פרטית","ג׳קוזי חיצוני","סלון ופינת אוכל","שני חדרי רחצה","העברה מהרכבת","ארוחת בוקר בחדר"],d:"הקומה העליונה כולה שלכם: סלון גדול, מרפסת גג עם ג׳קוזי ושקיעה מכל כיוון."}
+];
+window.HOTEL_ROOMS=ROOMS;
+const byId=id=>ROOMS.find(r=>r.id===id);
+
+/* hero */
+$$("[data-split]").forEach(h=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.append(w);return}const s=document.createElement("span");s.className="w";[...w].forEach(ch=>{const e=document.createElement("span");e.className="ch";e.style.setProperty("--i",i++);e.textContent=ch;s.append(e)});f.append(s)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=="BR")walk(c)})};h.setAttribute("aria-label",h.textContent.trim());walk(h);h.classList.add("split");$$("#h1 .w").forEach(w=>w.setAttribute("aria-hidden","true"))});
+const sl=$$(".slides img");let si=0;if(!RM)setInterval(()=>{sl[si].classList.remove("on");si=(si+1)%sl.length;sl[si].classList.add("on")},6500);
+
+/* dates */
+const dstr=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const today=new Date();today.setHours(12,0,0,0);
+["qIn","fIn"].forEach(i=>{$("#"+i).value=dstr(add(today,14));$("#"+i).min=dstr(today)});
+["qOut","fOut"].forEach(i=>{$("#"+i).value=dstr(add(today,16));$("#"+i).min=dstr(add(today,1))});
+const parse=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d,12)};
+
+/* marquee */
+const strip=[["breakfast","ארוחת בוקר על המרפסת"],["hero-pool","בריכת האינסוף"],["spa-towel","הספא"],["bar-wine","בר השקיעה"],["room-sea","חדר מול הים"],["beach-aerial","החוף"],["bath-marble","חדרי רחצה בשיש"],["dinner-candles","ארוחת ערב לזוגות"],["terrace-white","מרפסת הגג"],["pool-sunset","שקיעה מהבריכה"]];
+const fig=([s,c])=>`<figure><img src="images/${s}-s.webp" alt="" loading="lazy"><figcaption>${c}</figcaption></figure>`;
+const half=strip.slice(0,5),half2=strip.slice(5);
+$("#r1").innerHTML=[...half,...half2,...half,...half2].map(fig).join("");
+$("#r2").innerHTML=[...half2,...half,...half2,...half].map(fig).join("");
+
+/* rooms */
+$("#track").innerHTML=ROOMS.map(r=>`<article class="rc" data-id="${r.id}"><div class="im"><img src="images/${r.img}.webp" alt="${r.n}" loading="lazy"><span class="tg">${r.tag}</span></div><div class="bd"><h3>${r.n}</h3><div class="sp"><span><svg aria-hidden="true"><use href="#i-size"/></svg>${r.m} מ״ר</span><span><svg aria-hidden="true"><use href="#i-ppl"/></svg>עד ${r.g}</span><span><svg aria-hidden="true"><use href="#i-wave"/></svg>${r.v}</span></div><div class="pr"><b>${ils(r.p)} <small>ללילה</small></b><span class="go" aria-hidden="true"><svg width="20" height="20"><use href="#i-arr"/></svg></span></div><button class="stretch" data-room="${r.id}" aria-label="פרטים והזמנה: ${r.n}"></button></div></article>`).join("");
+const dRoom=$("#dRoom");
+function openRoom(id){const r=byId(id);$("#dRB").innerHTML=`<div class="ph"><img src="images/${r.img}.webp" alt="${r.n}"><div><img src="images/${r.more[0]}-s.webp" alt="" loading="lazy"><img src="images/${r.more[1]}-s.webp" alt="" loading="lazy"></div></div><div class="c"><p class="kick">${r.tag}</p><h2 class="d" id="dRT">${r.n}</h2><p class="lead" style="margin-top:12px">${r.d}</p><ul>${[r.m+" מ״ר","עד "+r.g+" אורחים",...r.am].map(a=>`<li><svg aria-hidden="true"><use href="#i-ok"/></svg>${a}</li>`).join("")}</ul><div class="pr"><div><b>${ils(r.p)}</b> <span class="tiny">ללילה, בהזמנה ישירה</span></div><button class="btn" data-bookroom="${r.id}">להזמנת החדר<svg aria-hidden="true"><use href="#i-arr"/></svg></button></div></div>`;dRoom.showModal()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-room]");if(b)openRoom(b.dataset.room);
+ const k=e.target.closest("[data-bookroom]");if(k){bookRoom(k.dataset.bookroom);}
+ const o=e.target.closest("[data-open]");if(o)$("#"+o.dataset.open).showModal();
+ const c=e.target.closest("[data-close]");if(c)c.closest("dialog").close();
+ if(e.target.closest("[data-wa]"))toast("באתר של המלון הכפתור יפתח צ׳אט וואטסאפ ישיר עם הקבלה.");});
+$$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
+function bookRoom(id){$$("dialog[open]").forEach(d=>d.close());$("#fRoom").value=id;price();$("#book").scrollIntoView({behavior:RM?"auto":"smooth"});setTimeout(()=>$("#fN").focus({preventScroll:true}),RM?0:900)}
+window.bookRoom=bookRoom;
+const tk=$("#track");$("#nx").onclick=()=>tk.scrollBy({left:-tk.clientWidth*.8,behavior:"smooth"});$("#pv").onclick=()=>tk.scrollBy({left:tk.clientWidth*.8,behavior:"smooth"});
+
+/* 3d room picker UI */
+const chips=$("#chips");chips.innerHTML=ROOMS.map(r=>`<button class="chip" data-t="${r.id}" aria-pressed="false">${r.n}</button>`).join("");
+let curT=null;
+function showType(id,no){curT=id;const r=byId(id);$$(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.t===id));
+ $("#unit").innerHTML=`<span class="no">${no?"חדר "+no:"מסומן במודל"}</span><h3>${r.n}</h3><dl><div><dt>שטח</dt><dd>${r.m} מ״ר</dd></div><div><dt>נוף</dt><dd>${r.v}</dd></div><div><dt>מלילה</dt><dd>${ils(r.p)}</dd></div></dl><button class="btn" data-bookroom="${r.id}">להזמנת ${r.n}<svg aria-hidden="true"><use href="#i-arr"/></svg></button>`}
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;showType(b.dataset.t);if(window.hotelSelect)window.hotelSelect(b.dataset.t)});
+document.addEventListener("hotelroom",e=>showType(e.detail.type,e.detail.no));
+showType("suite");
+
+/* gallery */
+const G=[["hero-pool","בריכת האינסוף בשקיעה","bg2"],["room-curtains","חדר זוגי, וילונות פתוחים לים","tl"],["breakfast","ארוחת בוקר על המרפסת","tl"],["terrace-white","מרפסת הגג","wd"],["bath-marble","חדר רחצה בשיש","tl"],["spa-cave","חדר טיפולים בספא","tl"],["suite-teal","סוויטת ספא",""],["balcony-view","הנוף מהמרפסת","tl"],["sunset-dinner","ארוחה מול השקיעה","wd"],["entrance","הכניסה למלון",""],["wine-terrace","יין על המרפסת","tl"],["bath-warm","אמבטיה עומדת בסוויטה","tl"]];
+$("#grid").innerHTML=G.map(([s,c,k],i)=>`<button class="gi rv ${k}" data-i="${i}" aria-label="הגדלה: ${c}"><img src="images/${s}${k==="bg2"||k==="wd"?"":"-s"}.webp" alt="${c}" loading="lazy"></button>`).join("");
+let gi=0;const lb=$("#dLb");const showG=i=>{gi=(i+G.length)%G.length;$("#lbI").src=`images/${G[gi][0]}.webp`;$("#lbI").alt=G[gi][1];$("#lbC").textContent=`${G[gi][1]} · ${gi+1}/${G.length}`};
+$("#grid").addEventListener("click",e=>{const b=e.target.closest(".gi");if(!b)return;showG(+b.dataset.i);lb.showModal()});
+$("#lbN").onclick=()=>showG(gi+1);$("#lbP").onclick=()=>showG(gi-1);
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")showG(gi+1);if(e.key==="ArrowRight")showG(gi-1)});
+
+/* faq */
+const F=[["מתי הצ׳ק-אין והצ׳ק-אאוט?","צ׳ק-אין מ-15:00 וצ׳ק-אאוט עד 11:00. מי שמזמין ישירות באתר מקבל צ׳ק-אאוט מאוחר עד 14:00, לפי זמינות."],["יש חניה?","כן, חניה פרטית ומקורה ללא תשלום לאורחי המלון, עם עמדת טעינה לרכב חשמלי."],["מה מדיניות הביטול?","ביטול חינם עד 7 ימים לפני ההגעה. אחר כך נחייב לילה אחד. בחגים ובאוגוסט התנאים עשויים להשתנות."],["ארוחת הבוקר כלולה?","כן, בכל החדרים. ארוחת בוקר ישראלית על המרפסת, כל יום בין 7:30 ל-11:00."],["אפשר להגיע עם ילדים?","בשמחה. חדרי המשפחה מתאימים לארבעה אורחים, ועריסה ניתנת לפי בקשה."],["אפשר להגיע עם כלב?","בחדרים בקומת הקרקע, בתיאום מראש ובתוספת תשלום."]];
+$("#fqs").innerHTML=F.map(([q,a])=>`<details><summary>${q}<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>${a}</p></details>`).join("")+`<p class="tiny" style="margin-top:16px">התשובות לדוגמה ויותאמו לנהלי המלון.</p>`;
+
+/* booking */
+const fRoom=$("#fRoom");fRoom.innerHTML=ROOMS.map(r=>`<option value="${r.id}">${r.n} · ${ils(r.p)}</option>`).join("");fRoom.value="sea";
+let shown=0,raf;
+function price(){const a=parse($("#fIn").value||dstr(add(today,14))),b=parse($("#fOut").value||dstr(add(today,16)));let n=Math.round((b-a)/864e5);const r=byId(fRoom.value);
+ if(!(n>0)){$("#eD").textContent="תאריך העזיבה צריך להיות אחרי תאריך ההגעה";n=1}else $("#eD").textContent="";
+ const tot=r.p*n,ota=tot/.9;$("#sN").textContent=n===1?"לילה אחד":n+" לילות";$("#sR").textContent=r.n;$("#sOta").textContent=ils(ota);$("#sSave").textContent=`חוסכים ${ils(ota-tot)} לעומת אתרי ההזמנות`;
+ cancelAnimationFrame(raf);const f=shown,t0=performance.now();const st=t=>{const k=RM?1:Math.min(1,(t-t0)/420),q=1-Math.pow(1-k,3);shown=f+(tot-f)*q;$("#sTot").textContent=ils(shown);if(k<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)}
+["fIn","fOut","fRoom","fG"].forEach(i=>$("#"+i).addEventListener("input",price));
+$("#fIn").addEventListener("change",()=>{const a=parse($("#fIn").value);if(parse($("#fOut").value)<=a)$("#fOut").value=dstr(add(a,2));$("#fOut").min=dstr(add(a,1));price()});
+$("#fG").addEventListener("change",()=>{const g=+$("#fG").value,r=byId(fRoom.value);if(g>r.g){const fit=ROOMS.find(x=>x.g>=g);fRoom.value=fit.id;price();toast(`${r.n} מתאים לעד ${r.g} אורחים. בחרנו לכם ${fit.n}.`)}});
+price();
+$("#quick").addEventListener("submit",e=>{e.preventDefault();$("#fIn").value=$("#qIn").value;$("#fOut").value=$("#qOut").value;$("#fG").value=$("#qG").value;$("#fG").dispatchEvent(new Event("change"));price();$("#book").scrollIntoView({behavior:RM?"auto":"smooth"})});
+$("#qIn").addEventListener("change",()=>{const a=parse($("#qIn").value);if(parse($("#qOut").value)<=a)$("#qOut").value=dstr(add(a,2));$("#qOut").min=dstr(add(a,1))});
+$("#form").addEventListener("submit",e=>{e.preventDefault();let ok=true;const set=(el,er,msg)=>{if(el)el.setAttribute("aria-invalid",!!msg);$("#"+er).textContent=msg||"";if(msg)ok=false};
+ set($("#fN"),"eN",$("#fN").value.trim().length<2?"נא לכתוב שם מלא":"");
+ set($("#fP"),"eP",/^0\d{1,2}-?\d{7}$/.test($("#fP").value.replace(/[\s-]/g,"").replace(/^(\d{3})(\d{7})$/,"$1$2"))?"":"נא לכתוב מספר ישראלי, למשל 050-1234567");
+ set(null,"eO",$("#fO").checked?"":"צריך לאשר כדי שנוכל לחזור אליכם");
+ if($("#eD").textContent)ok=false;
+ if(!ok){($("#form [aria-invalid=true]")||$("#fO")).focus();return}$("#form").hidden=true;$("#ok").classList.add("show");$("#ok").focus()});
+
+/* toast, header, menu, sticky bar */
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),3600)}
+const hd=$("#hdr"),mbar=$("#mbar");const onS=()=>{hd.classList.toggle("s",scrollY>30);const bk=$("#book").getBoundingClientRect();mbar.classList.toggle("on",scrollY>innerHeight*.8&&!(bk.top<innerHeight&&bk.bottom>0))};addEventListener("scroll",onS,{passive:true});onS();
+const mb=$("#mb"),nv=$("#nav");mb.onclick=()=>{const o=nv.classList.toggle("o");mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"סגירת תפריט":"פתיחת תפריט")};
+nv.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nv.classList.remove("o");mb.setAttribute("aria-expanded",false)}));
+addEventListener("keydown",e=>{if(e.key==="Escape"&&nv.classList.contains("o")){nv.classList.remove("o");mb.focus()}});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});$$(".rv").forEach(el=>io.observe(el));
+
+/* count-up figures */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const b=e.target,to=+b.dataset.count,dec=+(b.dataset.dec||0),i=b.querySelector("i");const tn=b.firstChild;if(RM)return;const t0=performance.now();const st=t=>{const k=Math.min(1,(t-t0)/1300),q=1-Math.pow(1-k,4);tn.textContent=(to*q).toFixed(dec);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}),{threshold:.6});
+$$("[data-count]").forEach(b=>cio.observe(b));
+
+/* GSAP scroll scenes */
+addEventListener("load",()=>{if(RM||!window.gsap||!window.ScrollTrigger)return;gsap.registerPlugin(ScrollTrigger);
+ gsap.to(".slides",{yPercent:14,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+ gsap.to(".hero .wrap",{y:-60,opacity:.2,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+ ScrollTrigger.matchMedia({"(min-width:701px)":()=>{
+  gsap.timeline({scrollTrigger:{trigger:".statement",start:"top top",end:"+=140%",scrub:true,pin:true}})
+   .fromTo(".statement .frame",{clipPath:"inset(12% 16% 12% 16% round 32px)"},{clipPath:"inset(0% 0% 0% 0% round 0px)",ease:"none"},0)
+   .fromTo(".statement .frame img",{scale:1.3},{scale:1,ease:"none"},0)
+   .fromTo(".statement .txt .kick,.statement h2",{y:80,opacity:0},{y:0,opacity:1,ease:"power2.out",duration:.4,stagger:.05},.2)
+   .fromTo(".plist li",{y:50,opacity:0},{y:0,opacity:1,ease:"power2.out",duration:.3,stagger:.1},.45)}});
+ const tk=$("#track"),hs=$(".hscroll");
+ ScrollTrigger.matchMedia({"(min-width:900px)":()=>{const dist=()=>Math.max(0,tk.scrollWidth-innerWidth);
+  gsap.to(tk,{x:()=>dist(),ease:"none",scrollTrigger:{trigger:hs,start:"top top",end:()=>"+="+dist(),scrub:.6,pin:true,invalidateOnRefresh:true}})}});
+ ScrollTrigger.create({trigger:"#building",start:"top bottom",end:"bottom top",onUpdate:s=>{if(window.hotelProgress)window.hotelProgress(s.progress)}});
+ $$("[data-par]").forEach(im=>gsap.fromTo(im,{yPercent:-5},{yPercent:5,ease:"none",scrollTrigger:{trigger:im.closest("section,figure"),start:"top bottom",end:"bottom top",scrub:true}}));
+ const rows=$$(".prow");let sk=0;ScrollTrigger.create({onUpdate:s=>{sk=gsap.utils.clamp(-6,6,s.getVelocity()/280)}});
+ gsap.ticker.add(()=>{sk*=.9;rows.forEach((r,i)=>r.style.setProperty("--sk",(i?-sk:sk).toFixed(2)+"deg"))});
+});
+}
+</script>
+</body>
+</html>
