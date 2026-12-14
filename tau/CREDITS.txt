@@ -1,0 +1,5 @@
+Unofficial redesign concept, not affiliated with Tel Aviv University.
+Photos: Pexels (Pexels license), illustrative only, not of the TAU campus. IDs: hero 17291324, coast 17291330, skyline 17291329, brut 4328661, walk 31039051, stairs 36770755, hall 8197558, aud 36834057, lib 17499783, lib2 30484324, micro 4033021, flask 18692575, museum 12227297, garden 6639890, grad 39192319, study 7683743, lawn 7972963, bones 36058209.
+3D: vintage_microscope + studio_small_09 HDRI, Poly Haven, CC0.
+Fonts: Rubik, Frank Ruhl Libre (OFL), self-hosted. Libraries: GSAP, ScrollTrigger, three.js.
+News/event headlines taken from tau.ac.il public homepage, 14.12.2026.
