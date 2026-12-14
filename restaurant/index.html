@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>דוגמה לאתר למסעדה | הזמנת שולחן</title>
+<meta name="description" content="דוגמה לאתר למסעדה בנהריה: תפריט, הזמנת שולחן, שעות ומיקום.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15140f">
+<meta property="og:title" content="דוגמה לאתר למסעדה | הזמנת שולחן">
+<meta property="og:description" content="דוגמה לאתר למסעדה בנהריה: תפריט, הזמנת שולחן, שעות ומיקום.">
+<meta property="og:image" content="images/1.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23d4a55a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--bg:#15140f;--surface:#201e17;--ink:#f1ead9;--muted:#b5aa93;--accent:#d4a55a;--on-accent:#1b160c;--line:#3a352a;--disp:'Frank','Heebo',serif;--body:'Heebo',system-ui,sans-serif;--r:10px;--r2:calc(var(--r) + 8px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+section[id]{scroll-margin-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{top:12px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.demo-bar{background:var(--ink);color:var(--bg);font-size:13px;font-weight:500;text-align:center;padding:7px 14px}
+.demo-bar b{color:var(--accent);font-weight:700}
+.hdr{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border-bottom:1px solid transparent;transition:border-color .3s}
+.hdr.solid{border-color:var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:20px;height:72px;transition:height .3s}
+.hdr.solid .wrap{height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-style:normal;font:700 17px/1 var(--disp)}
+.logo b{font:700 24px/1 var(--disp);letter-spacing:-.01em}
+.logo small{display:block;font-size:11px;color:var(--muted);letter-spacing:.14em;margin-top:3px}
+.nav{display:none;gap:26px;margin-inline-start:auto}
+.nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted);transition:color .2s}
+.nav a:hover{color:var(--ink)}
+.hcta{margin-inline-start:auto}
+@media(min-width:900px){.nav{display:flex}.hcta{margin-inline-start:0}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:16px;transition:transform .1s ease-out,background .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn-a{background:var(--accent);color:var(--on-accent);box-shadow:0 8px 24px -10px var(--accent)}
+.btn-a:hover{box-shadow:0 12px 30px -10px var(--accent)}
+.btn-o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-o:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-s{min-height:44px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{padding:28px 0 56px}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.hero{padding:48px 0 88px}.hero .wrap{grid-template-columns:1.05fr 1fr;gap:56px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--muted);margin-bottom:18px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+h1{font:500 clamp(2.6rem,7vw,4.9rem)/1.02 var(--disp);letter-spacing:-.02em;text-wrap:balance}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+.lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--muted);max-width:34em;margin:20px 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px;color:var(--muted)}
+.facts span{display:inline-flex;align-items:center;gap:7px}
+.facts svg{color:var(--accent)}
+.hero-img{position:relative;border-radius:var(--r2);overflow:hidden;aspect-ratio:4/4.3;background:var(--surface);box-shadow:0 40px 80px -40px rgba(0,0,0,.45)}
+.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:push 9s ease-out forwards}
+@keyframes push{to{transform:scale(1)}}
+.hero-tag{position:absolute;inset-inline-start:16px;bottom:16px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:16px;padding:12px 16px;font-size:14px;max-width:70%}
+.hero-tag b{display:block;font:700 18px/1.2 var(--disp)}
+/* strip */
+.strip{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0}
+.strip div{display:inline-flex;gap:44px;animation:marq 40s linear infinite;font:500 22px/1 var(--disp);color:var(--muted)}
+.strip span::after{content:"✦";margin-inline-start:44px;color:var(--accent)}
+@keyframes marq{to{transform:translateX(50%)}}
+/* sections */
+.sec{padding:72px 0}
+@media(min-width:900px){.sec{padding:110px 0}}
+.kick{display:block;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--accent);margin-bottom:12px}
+h2{font:500 clamp(2rem,4.6vw,3.3rem)/1.06 var(--disp);letter-spacing:-.015em;text-wrap:balance}
+.sub{color:var(--muted);max-width:40em;margin-top:14px;font-size:17px}
+.head{margin-bottom:36px}
+/* why */
+.why{display:grid;gap:14px}
+@media(min-width:760px){.why{grid-template-columns:1.3fr 1fr 1fr}}
+.wcard{background:var(--surface);border-radius:var(--r2);padding:26px;display:flex;flex-direction:column;gap:10px;min-height:200px}
+.wcard:first-child{padding:0;overflow:hidden;position:relative;min-height:300px}
+.wcard:first-child img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wcard:first-child div{position:relative;margin-top:auto;padding:24px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.wcard:first-child p{color:rgba(255,255,255,.86)}
+.wcard .no{font:700 14px/1 var(--body);color:var(--accent);letter-spacing:.1em}
+.wcard h3{font:700 22px/1.2 var(--disp)}
+.wcard p{color:var(--muted);font-size:15.5px}
+.wcard:not(:first-child) h3{margin-top:auto}
+@media(max-width:759px){.wcard{min-height:0}.wcard:not(:first-child) h3{margin-top:8px}}
+/* menu */
+.tabs{position:sticky;top:60px;z-index:20;background:var(--bg);padding:10px 0;margin-bottom:14px}
+.tabs .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--surface);cursor:pointer;font-weight:500;transition:background .2s,color .2s}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.cat{margin-top:34px}
+.cat h3{font:700 26px/1.2 var(--disp);margin-bottom:4px}
+.cat>p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.items{display:grid;gap:12px}
+@media(min-width:760px){.items{grid-template-columns:1fr 1fr}}
+.item{display:flex;gap:14px;align-items:stretch;background:var(--surface);border-radius:var(--r2);padding:10px;transition:transform .2s}
+.item .ph{flex:none;width:104px;height:104px;border-radius:var(--r);overflow:hidden;background:var(--line)}
+.item .ph img{width:100%;height:100%;object-fit:cover}
+.item .tx{flex:1;display:flex;flex-direction:column;padding:4px 2px;min-width:0}
+.item h4{font-size:17px;font-weight:700;line-height:1.3}
+.item .tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--accent);margin-inline-start:6px}
+.item p{font-size:14px;color:var(--muted);margin-top:3px}
+.item .row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:8px;gap:10px}
+.price{font-weight:700;font-variant-numeric:tabular-nums}
+.price small{font-weight:400;color:var(--muted);font-size:13px}
+.add{width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;transition:transform .1s ease-out,background .2s}
+.add:active{transform:scale(.9)}
+.add.on{background:var(--accent);color:var(--on-accent)}
+.note{font-size:13px;color:var(--muted);margin-top:22px}
+/* feature (form) */
+.feature{display:grid;gap:24px;background:var(--surface);border-radius:calc(var(--r2) + 10px);padding:18px;overflow:hidden}
+@media(min-width:900px){.feature{grid-template-columns:1fr 1fr;padding:22px;gap:40px;align-items:center}}
+.feature .fimg{border-radius:var(--r2);overflow:hidden;aspect-ratio:4/3.4}
+.feature .fimg img{width:100%;height:100%;object-fit:cover}
+.feature .fb{padding:6px 6px 10px}
+.feature ul{list-style:none;margin:18px 0 22px;display:grid;gap:8px}
+.feature li{display:flex;gap:10px;align-items:center;font-size:15.5px}
+.feature li::before{content:"";width:20px;height:20px;flex:none;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+form{display:grid;gap:12px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:13.5px;font-weight:500;margin-bottom:5px}
+input,select,textarea{width:100%;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);padding:10px 14px;font-size:16px;transition:border-color .2s}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none}
+.err{color:#b3261e;font-size:14px;min-height:1em}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:760px){.gal{grid-template-columns:2fr 1fr 1fr;gap:14px}}
+.gal figure{border-radius:var(--r2);overflow:hidden;aspect-ratio:1;background:var(--surface)}
+.gal figure:nth-child(1){grid-row:span 2;aspect-ratio:auto}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.04)}
+/* reviews placeholder */
+.revs{display:grid;gap:12px}
+@media(min-width:760px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{border:1.5px dashed var(--line);border-radius:var(--r2);padding:24px;color:var(--muted);font-size:15px}
+.rev b{display:block;color:var(--accent);letter-spacing:.1em;margin-bottom:8px}
+/* visit */
+.visit{display:grid;gap:14px}
+@media(min-width:900px){.visit{grid-template-columns:1fr 1.2fr}}
+.box{background:var(--surface);border-radius:var(--r2);padding:26px}
+.hours{width:100%;border-collapse:collapse;margin:12px 0 18px;font-variant-numeric:tabular-nums}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hours td:last-child{text-align:left}
+.hours tr.today td{font-weight:700;color:var(--accent)}
+.contact{display:grid;gap:8px}
+.contact a{display:flex;align-items:center;gap:12px;min-height:48px;text-decoration:none;font-weight:500}
+.contact a span{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--bg)}
+.map{border-radius:var(--r2);overflow:hidden;min-height:280px;background:var(--surface);position:relative;display:grid;place-items:center;text-align:center;padding:24px}
+.map svg.bgmap{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.map .pin{position:relative;display:grid;gap:12px;justify-items:center}
+.status{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500}
+.status i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.status.open i{background:#1f9d55;box-shadow:0 0 0 4px rgba(31,157,85,.18)}
+/* final */
+.final{text-align:center;padding:90px 0 120px}
+.final h2{font-size:clamp(2.4rem,6vw,4.4rem)}
+.final p{color:var(--muted);margin:14px auto 26px;max-width:32em}
+footer{border-top:1px solid var(--line);padding:34px 0 110px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer button{background:none;border:0;cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+@media(min-width:900px){footer{padding-bottom:40px}}
+/* mobile bar */
+.mbar{position:fixed;inset-inline:12px;bottom:12px;z-index:60;display:flex;gap:10px;padding:8px;border-radius:999px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);box-shadow:0 12px 40px -12px rgba(0,0,0,.35);transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.9,.3,1)}
+.mbar.on{transform:none}
+.mbar .call{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--surface);flex:none;text-decoration:none}
+.mbar .btn{flex:1}
+@media(min-width:900px){.mbar{display:none}}
+.cnt{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:999px;background:var(--on-accent);color:var(--accent);font-size:13px;padding:0 6px}
+/* sheet */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.42);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;inset-inline:0;bottom:0;z-index:90;background:var(--bg);border-radius:26px 26px 0 0;max-height:88vh;display:flex;flex-direction:column;transform:translateY(105%);transition:transform .42s cubic-bezier(.2,.9,.3,1);box-shadow:0 -20px 60px -20px rgba(0,0,0,.4)}
+.sheet.on{transform:none}
+.sheet[hidden]{display:none}
+@media(min-width:760px){.sheet{inset-inline:auto;inset-inline-end:24px;bottom:24px;width:420px;border-radius:26px;transform:translateY(20px) scale(.97);opacity:0;pointer-events:none;transition:transform .3s,opacity .25s}.sheet.on{transform:none;opacity:1;pointer-events:auto}}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:20px 22px 10px}
+.sh h3{font:700 22px/1.2 var(--disp)}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--surface);cursor:pointer;display:grid;place-items:center}
+.sb{overflow:auto;padding:4px 22px 10px;flex:1}
+.line{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.line .nm{flex:1;font-weight:500}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:36px;height:36px;border-radius:50%;border:0;background:var(--surface);cursor:pointer;font-size:18px}
+.sf{padding:14px 22px 22px;border-top:1px solid var(--line);display:grid;gap:12px}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+.empty{padding:30px 0;text-align:center;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-weight:500;z-index:120;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:calc(100% - 40px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;border-radius:24px;padding:0;max-width:min(560px,calc(100% - 32px));background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog .db{padding:26px;max-height:70vh;overflow:auto;font-size:15px}
+dialog h3{font:700 22px/1.2 var(--disp);margin-bottom:12px}
+dialog p{margin-bottom:10px;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+h1 em,h2 em{color:var(--accent)}.hero-img{aspect-ratio:4/4.6}.btn-a{box-shadow:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן</a>
+<div class="demo-bar" role="note"><b>דוגמה לאתר</b> · השם, התפריט והתמונות יוחלפו בשל המסעדה שלכם</div>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="לראש העמוד"><i aria-hidden="true">ש</i><div><b>השם שלכם</b><small>RESTAURANT · NAHARIYA</small></div></a>
+    <nav class="nav" aria-label="ניווט ראשי"><a href="#menu">תפריט</a><a href="#book">הזמנת שולחן</a><a href="#gallery">גלריה</a><a href="#visit">שעות ומיקום</a></nav>
+    <a class="btn btn-a btn-s hcta" href="#book">הזמנת שולחן</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">מסעדה ים-תיכונית · נהריה</span>
+      <h1>ערב טוב<br>מתחיל <em>בשולחן.</em></h1>
+      <p class="lead">מטבח ים-תיכוני עם חומרי גלם מהגליל ומהים, אווירה טובה ושירות שזוכר אתכם. מזמינים שולחן כאן, בלי לחכות על הקו.</p>
+      <div class="ctas"><a class="btn btn-a" href="#book">הזמנת שולחן</a><a class="btn btn-o" href="#menu">לתפריט</a></div>
+      <div class="facts"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>ביקורות מגוגל יופיעו כאן</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>פתוח עד חצות</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z"/></svg>אישור בוואטסאפ</span></div>
+    </div>
+    <div class="hero-img reveal"><img src="images/1.webp" alt="שולחן מסעדה עם מגוון מנות ים-תיכוניות" width="1000" height="1075" fetchpriority="high"><div class="hero-tag"><b>השולחן מחכה</b>הזמנה בשתי לחיצות</div></div>
+  </div>
+</section>
+<div class="strip" aria-hidden="true"><div><span>דגים טריים</span><span>מטבח ים-תיכוני</span><span>יין ובר</span><span>אירועים קטנים</span><span>הזמנת שולחן אונליין</span><span>דגים טריים</span><span>מטבח ים-תיכוני</span><span>יין ובר</span><span>אירועים קטנים</span><span>הזמנת שולחן אונליין</span></div></div>
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="head reveal"><span class="kick">החוויה</span><h2>לא רק לאכול.<br><em>לשבת.</em></h2></div>
+    <div class="why"><div class="wcard reveal"><img src="images/3.webp" alt="" loading="lazy" width="900" height="900"><div><h3>ערב שלם, לא רק ארוחה</h3><p>תאורה חמה, מוזיקה נכונה וצוות שלא ממהר.</p></div></div><div class="wcard reveal"><span class="no">02</span><h3>מהים לצלחת</h3><p>דגים טריים לפי מה שעלה ברשת הבוקר.</p></div><div class="wcard reveal"><span class="no">03</span><h3>אירועים קטנים</h3><p>ימי הולדת וארוחות משפחתיות עד 40 איש.</p></div></div>
+  </div>
+</section>
+<section class="sec" id="menu" style="padding-top:20px">
+  <div class="wrap head reveal"><span class="kick">תפריט</span><h2>מה על השולחן.</h2><p class="sub">לוחצים + כדי לשמור מנות ולשלוח אותן יחד עם הזמנת השולחן.</p></div>
+  <div class="tabs"><div class="wrap" id="tabs" role="tablist" aria-label="קטגוריות"></div></div>
+  <div class="wrap" id="cats"></div>
+  <p class="wrap note">המחירים והפריטים בדף הם לדוגמה בלבד. התמונות להמחשה.</p>
+</section>
+<section class="sec" id="book" style="padding-top:30px">
+  <div class="wrap">
+    <div class="feature reveal">
+      <div class="fimg"><img src="images/3.webp" alt="חלל המסעדה בערב" loading="lazy" width="900" height="765"></div>
+      <div class="fb">
+        <span class="kick">הזמנת שולחן</span><h2>שומרים לכם<br><em>שולחן.</em></h2><p class="sub">בוחרים יום, שעה וכמה אתם. הבקשה מגיעה למסעדה, ואישור חוזר אליכם בוואטסאפ.</p>
+        <ul><li>אישור מהיר בוואטסאפ</li><li>אפשר לבקש שולחן בחוץ</li><li>אירועים עד 40 סועדים</li></ul>
+        <form id="fForm" novalidate>
+          <div class="hp" aria-hidden="true"><label for="fWeb">אתר</label><input id="fWeb" tabindex="-1" autocomplete="off"></div>
+          <div class="f2"><div><label for="fName">שם</label><input id="fName" type="text" autocomplete="name" maxlength="60" required></div><div><label for="fPhone">טלפון</label><input id="fPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required></div></div><div class="f2"><div><label for="fDate">תאריך</label><input id="fDate" type="date" required></div><div><label for="fTime">שעה</label><input id="fTime" type="time" required></div></div><div><label for="fGuests">כמה סועדים</label><select id="fGuests" required><option value="">בחירה</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7–10</option><option>יותר מ-10</option></select></div><div><label for="fNote">בקשה מיוחדת</label><textarea id="fNote" maxlength="400"></textarea></div>
+          <p class="err" id="fErr" role="alert"></p>
+          <button class="btn btn-a" type="submit">שליחת בקשה להזמנה</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="gallery" style="padding-top:30px">
+  <div class="wrap">
+    <div class="head reveal"><span class="kick">גלריה</span><h2>הצצה<br><em>פנימה.</em></h2></div>
+    <div class="gal reveal"><figure><img src="images/3.webp" alt="חלל המסעדה" loading="lazy" width="800" height="800"></figure><figure><img src="images/1.webp" alt="מנות על השולחן" loading="lazy" width="800" height="800"></figure><figure><img src="images/2.webp" alt="דג על הגריל" loading="lazy" width="800" height="800"></figure><figure><img src="images/4.webp" alt="קינוח" loading="lazy" width="800" height="800"></figure><figure><img src="images/1.webp" alt="סלטים" loading="lazy" width="800" height="800"></figure></div>
+  </div>
+</section>
+<section class="sec" id="reviews" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="kick">ביקורות</span><h2>מה הלקוחות <em style="font-style:normal;color:var(--accent)">כותבים עליכם.</em></h2><p class="sub">כאן יופיעו ביקורות אמיתיות של הלקוחות שלכם מגוגל, עם קישור לדרג אתכם.</p></div>
+    <div class="revs reveal"><div class="rev"><b>★★★★★</b>הביקורת הכי טובה שלכם מגוגל</div><div class="rev"><b>★★★★★</b>עוד ביקורת אמיתית</div><div class="rev"><b>★★★★★</b>ועוד אחת</div></div>
+  </div>
+</section>
+<section class="sec" id="visit" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="kick">שעות ומיקום</span><h2>שעות <em>ומיקום.</em></h2></div>
+    <div class="visit reveal">
+      <div class="box">
+        <span class="status" id="status"><i></i><span>…</span></span>
+        <table class="hours" id="hours" aria-label="שעות פתיחה"></table>
+        <div class="contact">
+          <a href="tel:+972400000000"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>04-000-0000</a>
+          <a href="https://maps.google.com/?q=%D7%A0%D7%94%D7%A8%D7%99%D7%94" target="_blank" rel="noopener"><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>הכתובת שלכם, נהריה · ניווט</a>
+        </div>
+      </div>
+      <div class="map"><svg class="bgmap" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="var(--line)" stroke-width="10"><path d="M-20 80h440M-20 200h440M90-20v340M260-20v340"/></g><g fill="none" stroke="var(--line)" stroke-width="4"><path d="M-20 140h440M170-20v340M340-20v340M-20 250h440"/></g><path d="M300-20q60 160 0 340h140V-20z" fill="color-mix(in srgb,var(--accent) 14%,transparent)"/></svg><div class="pin"><svg width="46" height="46" viewBox="0 0 24 24" fill="var(--accent)" aria-hidden="true"><path d="M12 22s-7-6.4-7-12.2A7 7 0 0 1 19 9.8C19 15.6 12 22 12 22z"/><circle cx="12" cy="9.6" r="2.6" fill="var(--bg)"/></svg><b>הכתובת שלכם, נהריה</b><a class="btn btn-o btn-s" href="https://maps.google.com/?q=%D7%A0%D7%94%D7%A8%D7%99%D7%94" target="_blank" rel="noopener">פתיחה בגוגל מפות</a></div></div>
+    </div>
+  </div>
+</section>
+<section class="final">
+  <div class="wrap reveal"><h2>נתראה <em>הערב?</em></h2><p>שולחן לשניים או לעשרים. מזמינים כאן, ומאשרים לכם בוואטסאפ.</p><a class="btn btn-a" href="#book">הזמנת שולחן</a></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>© <span id="yr"></span> השם שלכם · הכתובת שלכם, נהריה · 04-000-0000<br><small>דוגמה לאתר. השם, התמונות, המחירים והשעות לדוגמה ויוחלפו בפרטים של העסק. הטפסים בדף לא שולחים מידע לשום מקום.</small></div>
+    <nav aria-label="מידע משפטי"><button data-legal="privacy">מדיניות פרטיות</button><button data-legal="a11y">הצהרת נגישות</button><button data-legal="terms">תנאי שימוש</button></nav>
+  </div>
+</footer>
+<div class="mbar" id="mbar"><a class="call" href="tel:+972400000000" aria-label="התקשרו"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a><button class="btn btn-a" id="mMain" type="button">הזמנת שולחן</button></div>
+<div class="ov" id="ov"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT" hidden>
+  <div class="sh"><h3 id="shT">מנות ששמרתם</h3><button class="x" id="shX" aria-label="סגירה"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="sb" id="shB"></div>
+  <div class="sf" id="shF"></div>
+</aside>
+<dialog id="legal"><div class="db" id="lgB"></div><div style="padding:0 26px 22px"><button class="btn btn-o btn-s" onclick="this.closest('dialog').close()">סגירה</button></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const C={"menu": [{"t": "פתיחה", "s": "מומלץ לחלוק.", "items": [{"n": "מגש סלטי הבית", "d": "מבחר סלטים, טחינה ולחם מהטאבון.", "p": 48, "img": "1"}, {"n": "קרפצ׳יו דג", "d": "שמן זית, לימון, צ׳ילי ועשבים.", "p": 58, "img": "2"}, {"n": "סלט עגבניות וזעתר", "d": "עגבניות, בצל סגול, זעתר ושמן זית.", "p": 42, "img": "1"}]}, {"t": "עיקריות", "s": "מוגש עם תוספת לבחירה.", "items": [{"n": "דג היום על הגריל", "d": "לפי מה שהגיע הבוקר.", "p": 118, "img": "2", "tag": "מומלץ"}, {"n": "אנטריקוט", "d": "300 גרם, על הגריל, עם ירקות צלויים.", "p": 134, "img": "2"}, {"n": "ריזוטו פטריות", "d": "פטריות יער ושמן כמהין.", "p": 76, "img": "1"}]}, {"t": "קינוחים", "s": "", "items": [{"n": "מלבי", "d": "מי ורדים, פיסטוק וקוקוס.", "p": 36, "img": "4"}, {"n": "עוגת שוקולד חמה", "d": "עם כדור גלידה.", "p": 44, "img": "4"}]}], "hours": [["12:00", "00:00"], ["12:00", "00:00"], ["12:00", "00:00"], ["12:00", "00:00"], ["12:00", "00:00"], ["12:00", "16:00"], ["19:30", "00:00"]], "cartBtn": "המנות שלי", "cartEmpty": "עוד לא שמרתם מנות.", "cartSend": "שליחה עם הזמנת השולחן", "cartTotalLabel": "סה״כ משוער", "mbar": "הזמנת שולחן", "mbarTarget": "book"};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ils=n=>"₪"+n.toLocaleString("he-IL");
+const toast=t=>{const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),2800)};
+$("#yr").textContent=new Date().getFullYear();
+/* menu */
+$("#tabs").innerHTML=C.menu.map((c,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-go="c${i}">${esc(c.t)}</button>`).join("");
+const plus='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+const check='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+$("#cats").innerHTML=C.menu.map((c,i)=>`<div class="cat" id="c${i}"><h3>${esc(c.t)}</h3><p>${esc(c.s||"")}</p><div class="items">${c.items.map((it,j)=>`<article class="item reveal"><div class="ph">${it.img?`<img src="images/${it.img}.webp" alt="" loading="lazy" width="208" height="208">`:""}</div><div class="tx"><h4>${esc(it.n)}${it.tag?`<span class="tag">${esc(it.tag)}</span>`:""}</h4><p>${esc(it.d)}</p><div class="row"><span class="price">${it.from?"<small>החל מ-</small>":""}${ils(it.p)}${it.u?` <small>${esc(it.u)}</small>`:""}</span><button class="add" data-id="${i}-${j}" aria-label="הוספה: ${esc(it.n)}">${plus}</button></div></div></article>`).join("")}</div></div>`).join("");
+$$(".tab").forEach(b=>b.onclick=()=>{const el=document.getElementById(b.dataset.go);window.scrollTo({top:el.getBoundingClientRect().top+scrollY-130,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.go===e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
+$$(".cat").forEach(c=>io2.observe(c));
+/* list / cart */
+const cart=new Map();
+const item=id=>{const[i,j]=id.split("-").map(Number);return C.menu[i].items[j]};
+const count=()=>[...cart.values()].reduce((a,b)=>a+b,0);
+function sync(){$$(".add").forEach(b=>{const on=cart.has(b.dataset.id);b.classList.toggle("on",on);b.innerHTML=on?check:plus});const n=count();$("#mMain").innerHTML=n?`${esc(C.cartBtn)} <span class="cnt">${n}</span>`:esc(C.mbar);renderSheet()}
+$("#cats").addEventListener("click",e=>{const b=e.target.closest(".add");if(!b)return;const id=b.dataset.id;if(cart.has(id))cart.delete(id);else{cart.set(id,1);toast(`נוסף: ${item(id).n}`)}sync()});
+function renderSheet(){const ids=[...cart.keys()];if(!ids.length){$("#shB").innerHTML=`<p class="empty">${esc(C.cartEmpty)}</p>`;$("#shF").innerHTML="";return}
+$("#shB").innerHTML=ids.map(id=>{const it=item(id);return`<div class="line"><span class="nm">${esc(it.n)}</span><div class="qty"><button data-q="-1" data-id="${id}" aria-label="הפחתה">−</button><b>${cart.get(id)}</b><button data-q="1" data-id="${id}" aria-label="הוספה">+</button></div><span class="price">${ils(it.p*cart.get(id))}</span></div>`}).join("");
+const t=ids.reduce((a,id)=>a+item(id).p*cart.get(id),0);
+$("#shF").innerHTML=`<div class="tot"><span>${C.cartTotalLabel}</span><span>${ils(t)}</span></div><button class="btn btn-a" id="send">${esc(C.cartSend)}</button><small style="color:var(--muted);text-align:center">בדוגמה ההודעה לא נשלחת לשום מקום</small>`;
+$("#send").onclick=()=>{toast("דוגמה: באתר האמיתי ההודעה נפתחת אצלכם בוואטסאפ");close()}}
+$("#shB").addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(!b)return;const id=b.dataset.id,q=cart.get(id)+Number(b.dataset.q);q>0?cart.set(id,q):cart.delete(id);sync()});
+let last;function open(){last=document.activeElement;const s=$("#sheet");s.hidden=false;requestAnimationFrame(()=>{s.classList.add("on");$("#ov").classList.add("on");$("#shX").focus()})}
+function close(){const s=$("#sheet");s.classList.remove("on");$("#ov").classList.remove("on");setTimeout(()=>s.hidden=true,400);last&&last.focus()}
+$("#shX").onclick=close;$("#ov").onclick=close;addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#sheet").classList.contains("on"))close()});
+$("#mMain").onclick=()=>{if(count())open();else location.hash="#"+C.mbarTarget};
+sync();
+/* form */
+const today=new Date().toISOString().slice(0,10);$$('#fForm input[type=date]').forEach(i=>i.min=today);
+$("#fForm").addEventListener("submit",e=>{e.preventDefault();const err=$("#fErr");err.textContent="";if($("#fWeb").value)return;
+const bad=$$("#fForm [required]").find(f=>!f.value.trim());if(bad){err.textContent=`נא למלא: ${bad.closest("div").querySelector("label").textContent}`;bad.focus();return}
+const ph=$("#fPhone");if(ph&&!/^0\d{1,2}-?\d{7}$/.test(ph.value.replace(/\s/g,""))){err.textContent="מספר טלפון לא תקין";ph.focus();return}
+toast("דוגמה: באתר האמיתי הפנייה מגיעה אליכם לוואטסאפ");e.target.reset()});
+/* hours */
+const days=["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"],d=new Date().getDay();
+$("#hours").innerHTML=C.hours.map((h,i)=>`<tr class="${i===d?"today":""}"><td>${days[i]}</td><td dir="ltr">${h?h.join("–"):"סגור"}</td></tr>`).join("");
+(()=>{const h=C.hours[d],st=$("#status");if(!h){st.lastChild.textContent="סגור היום";return}const m=new Date().getHours()*60+new Date().getMinutes(),[a,b]=h.map(x=>{const[H,M]=x.split(":").map(Number);return H*60+M});const o=m>=a&&m<(b<=a?b+1440:b);st.classList.toggle("open",o);st.lastChild.textContent=o?`פתוח עכשיו · עד ${h[1]}`:`סגור עכשיו · נפתח ב-${h[0]}`})();
+/* legal */
+const L={privacy:`<h3>מדיניות פרטיות (טיוטה)</h3><p>זהו אתר לדוגמה. הטפסים בו לא שומרים ולא שולחים מידע.</p><p>באתר האמיתי: פרטים שתשאירו (שם וטלפון) ישמשו רק כדי לחזור אליכם, יישלחו לעסק בוואטסאפ ולא יועברו לאחרים. אפשר לבקש מחיקה בטלפון של העסק. המדיניות תותאם לחוק הגנת הפרטיות ותיקון 13.</p>`,a11y:`<h3>הצהרת נגישות (טיוטה)</h3><p>האתר נבנה לפי הנחיות WCAG 2.2 ברמה AA ותקן ישראלי 5568: ניווט במקלדת, טקסט חלופי לתמונות, ניגודיות צבעים ותמיכה בהפחתת תנועה.</p><p>באתר האמיתי יופיעו פרטי רכז הנגישות של העסק ותאריך הבדיקה האחרון.</p>`,terms:`<h3>תנאי שימוש (טיוטה)</h3><p>המידע באתר, כולל מחירים ושעות, עשוי להשתנות. הזמנה או תור נחשבים מאושרים רק אחרי אישור מהעסק.</p>`};
+$$("[data-legal]").forEach(b=>b.onclick=()=>{$("#lgB").innerHTML=L[b.dataset.legal];$("#legal").showModal()});
+/* header + reveal + bar */
+const hdr=$("#hdr"),mb=$("#mbar");addEventListener("scroll",()=>{hdr.classList.toggle("solid",scrollY>10);mb.classList.toggle("on",scrollY>420)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+if(location.search.includes("shot"))$$(".reveal").forEach(el=>el.classList.add("in"));else $$(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

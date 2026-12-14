@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>דוגמאות אתרים לפי סוג עסק</title>
+<meta name="claude:search" content="A hub of six unbranded sample websites for local businesses: street food, pizzeria, restaurant, bakery, beauty salon and retail shop. Each card opens a full Hebrew demo site with a placeholder business name, photos, menu or services and a WhatsApp order or booking form.">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f4f1ea;--ink:#1a1714;--mut:#6c645b}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif;padding:40px 20px 60px}
+main{max-width:1100px;margin:auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin-bottom:10px}
+p{color:var(--mut);max-width:40em}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:30px}
+a{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:20px;overflow:hidden;transition:transform .15s}
+a:active{transform:scale(.98)}a:focus-visible{outline:3px solid #c7361f;outline-offset:3px}
+img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+b{display:block;font-size:20px;padding:14px 18px 2px}
+span{display:block;color:var(--mut);font-size:14px;padding:0 18px 16px}
+</style></head><body><main>
+<h1>דוגמאות אתרים לפי סוג עסק</h1>
+<p>כל דוגמה בלי שם של עסק אמיתי. מראים אותה לעסק מאותו תחום, ואם אהבו, מחליפים לשם, לתפריט ולתמונות שלהם.</p>
+<div class="g" id="g"></div>
+</main>
+<script>{const L=[["street-food","אוכל רחוב","שווארמה, פלאפל, חומוס · הזמנה עם סל","images/plate.webp"],["pizza","פיצרייה","תפריט, הזמנה בוואטסאפ, מגשים לאירועים","images/1.webp"],["restaurant","מסעדה ובית קפה","תפריט והזמנת שולחן","images/1.webp"],["bakery","מאפייה וקונדיטוריה","הזמנה מראש לשישי, עוגות לאירועים","images/1.webp"],["beauty","יופי: מספרה, קוסמטיקה, לייזר","טיפולים, מחירים וקביעת תור","images/1.webp"],["shop","חנות","קטלוג ושמירת פריט במלאי","images/1.webp"]];
+document.getElementById("g").innerHTML=L.map(([d,t,s,i])=>`<a href="${d}/index.html"><img src="${d}/${i}" alt="" loading="lazy"><b>${t}</b><span>${s}</span></a>`).join("")}</script>
+</body></html>
