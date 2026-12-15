@@ -21,7 +21,7 @@ if (host) {
 
 async function start() {
   const R = new T.WebGLRenderer({ antialias: false, powerPreference: "high-performance" });
-  R.setPixelRatio(Math.min(devicePixelRatio, SMALL ? 1.5 : 2));
+  R.setPixelRatio(Math.min(devicePixelRatio, 1.5));
   R.outputColorSpace = T.SRGBColorSpace;
   R.toneMapping = T.NeutralToneMapping;
   R.toneMappingExposure = 1.0;
